@@ -23,11 +23,12 @@ status: mature
 ## 💡 Concepts (개념·패턴·알고리즘)
 
 - [[agent-evaluation]] — agent의 응답과 도구 사용을 채점하고 CI 관문으로 쓰는 일 (소스 4개, 마지막 업데이트 2026-11-30)
-- [[agentic-engineering]] — 사람이 구조를 설계하고 agent가 구현·검증하는 개발 방식 (소스 4개, 마지막 업데이트 2026-11-30)
-- [[ai-agent]] — LLM에 계획·도구·자율성을 더한 시스템의 정의와 LLM/agent 선택 기준 (소스 4개, 마지막 업데이트 2026-11-30)
+- [[agentic-engineering]] — 사람이 구조를 설계하고 agent가 구현·검증하는 개발 방식 (소스 5개, 마지막 업데이트 2026-11-30)
+- [[ai-agent]] — LLM에 계획·도구·자율성을 더한 시스템의 정의와 LLM/agent 선택 기준 (소스 5개, 마지막 업데이트 2026-11-30)
 - [[closing-the-loop]] — agent가 자기 작업을 검증하고 스스로 고치게 하는 일 (소스 3개, 마지막 업데이트 2026-11-30)
 - [[context-engineering]] — LLM에 여러 수준의 지침을 주어 출력을 최적화하는 일 (소스 2개, 마지막 업데이트 2026-11-30)
-- [[vibe-coding]] — 자연어 의도를 동작하는 앱으로 바꾸는 개발 방식과 안전장치 (소스 4개, 마지막 업데이트 2026-11-30)
+- [[software-engineering]] — 여러 힘의 균형을 잡는 일, 추상화의 역사와 자동화 범위 논쟁 (소스 3개, 마지막 업데이트 2026-11-30)
+- [[vibe-coding]] — 자연어 의도를 동작하는 앱으로 바꾸는 개발 방식과 안전장치 (소스 5개, 마지막 업데이트 2026-11-30)
 
 ---
 
@@ -44,6 +45,7 @@ status: mature
 - [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]] — OpenClaw 제작자의 agentic engineering 인터뷰 (The Pragmatic Engineer, 2026-01-28, 마지막 업데이트 2026-11-30)
 - [[2026-01-31-ibm-technology-what-is-vibe-coding]] — vibe coding의 정의와 단계별 모범 사례 (IBM Technology, 2026-01-31, 마지막 업데이트 2026-11-30)
 - [[2026-02-02-y-combinator-cursor-for-product-managers]] — 무엇을 만들지 정하는 일을 돕는 AI-native 시스템 제안 (Y Combinator, 2026-02-02, 마지막 업데이트 2026-11-30)
+- [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]] — 추상화의 역사로 본 AI와 software engineering, Grady Booch 인터뷰 (The Pragmatic Engineer, 2026-02-04, 마지막 업데이트 2026-11-30)
 
 ---
 

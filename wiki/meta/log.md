@@ -74,3 +74,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[agentic-engineering]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]] (Connections), [[index]], [[glossary]] (PRD, product discovery), 2026_ai_agent_videos_monthly.md (5/232)
 - contradictions: 없음. 사전 설계 쟁점과 층위가 달라 앞 단계로 기록.
 - notes: 자동 자막. "Cloud Code"는 원문대로 두고 확인 필요로 표시. YC가 창업자를 찾는 제안이며 사례나 측정값은 없음. product discovery·Cursor·Y Combinator 독립 페이지는 보류.
+
+## [2026-11-30 23:45] ingest | The third golden age of software engineering
+- source: [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]]
+- created: [[software-engineering]]
+- updated: [[agentic-engineering]], [[vibe-coding]], [[ai-agent]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-01-31-ibm-technology-what-is-vibe-coding]]·[[2026-02-02-y-combinator-cursor-for-product-managers]] (Connections), [[index]], [[glossary]] (levels of abstraction), 2026_ai_agent_videos_monthly.md (6/232)
+- contradictions: 등록 없음. Amodei의 전망은 진행자가 전한 말뿐이므로 [[software-engineering]]에 열린 쟁점으로 기록.
+- notes: 자동 자막. 광고 속 주장은 제외. 게스트가 IBM 소속이라 IBM Technology 영상들과 완전히 독립된 출처로 세지 않음. Grady Booch·multi-agent·Cursor·Claude 독립 페이지는 보류.

@@ -3,7 +3,7 @@ title: Vibe Coding
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]
 tags: [vibe-coding, coding-agent]
 status: draft
 ---
@@ -29,6 +29,12 @@ status: draft
 | demo 앱 scaffolding ([2:34](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=154s)) | API key가 있는 작업 ([3:28](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=208s)) |
 | codebase에 대한 질문 ([3:05](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=185s)) | hallucination ([3:28](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=208s)) |
 | CLI, UI, script ([3:05](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=185s)) | 테스트·리뷰·CI·문서화를 건너뜀 ([3:28](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=208s)) |
+
+### 버릴 소프트웨어와 오래갈 소프트웨어
+
+[[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|Grady Booch 인터뷰]]는 소프트웨어의 수명으로 나눈다. 버릴 것이라면 원하는 대로 해도 되고, 오래갈 것이라면 기본기가 필요하다 ([55:02](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3302s)). 비전문가가 만드는 소프트웨어가 늘어나는 것을 반긴다 ([56:36](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3396s), [57:07](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3427s)). Booch는 vibe coding이라는 말을 쓰지 않는다. [[software-engineering]] 참조.
+
+> 💭 Claude의 해석: IBM vibe coding 영상의 demo와 운영 구분과 가깝지만 기준이 다르다. 짧게 쓸 것이라도 API key를 다루면 위험하므로 수명만으로 안전을 판단할 수는 없다.
 
 ## Key Points
 
@@ -74,6 +80,7 @@ Peter Steinberger는 vibe coding이라는 말을 좋아하지 않으며 자신�
 
 ## Related
 
+- [[software-engineering]] — 오래갈 소프트웨어에 필요한 기본기
 - [[openclaw]] — API key가 있는 환경에서 agent가 key를 찾아 쓴 사례
 - [[closing-the-loop]] — 테스트와 실행 결과로 스스로 고치게 하는 원칙
 - [[agentic-engineering]] — 구조를 설계하고 검증 loop를 두는 방식
@@ -86,3 +93,4 @@ Peter Steinberger는 vibe coding이라는 말을 좋아하지 않으며 자신�
 - [[wiki/sources/2026-01-26-ibm-technology-agents-vs-llms|AI Agents vs. LLMs (2026-01-26)]]
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
+- [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]

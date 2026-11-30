@@ -3,7 +3,7 @@ title: Agentic Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]
 tags: [agentic-engineering, coding-agent, workflow]
 status: draft
 ---
@@ -41,6 +41,10 @@ Peter Steinberger는 이런 방식이 누군가에게는 맞을 수도 있다고
 
 > 💭 Claude의 해석: 이 영상은 **무엇을 왜 만들지**를, 위 쟁점은 **구현 전에 얼마나 설계할지**를 묻는다. 만들기 전에는 원하는 것을 알기 어렵다는 Peter Steinberger의 말과는 강조점이 다르다. 프로토타입도 무엇을 만들지 알아내는 수단일 수 있어 함께 성립한다.
 
+## 시스템을 이해하는 일
+
+Peter Steinberger는 줄 단위가 아니라 시스템을 이해하며 설계한다 ([48:47](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2927s)). [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|Grady Booch 인터뷰]]도 초점을 프로그램과 앱에서 시스템으로 옮기라고 권한다 ([1:08:37](https://www.youtube.com/watch?v=OfMAtaocvJw&t=4117s)). Booch는 agentic engineering을 말하지 않으며, 코드를 읽지 않아도 된다고 하지도 않는다. [[software-engineering]] 참조.
+
 ## 비용과 조건
 
 - 여러 agent를 오가는 일은 정신적으로 더 힘들다 ([54:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3281s)).
@@ -62,6 +66,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Related
 
+- [[software-engineering]] — 코드 작성보다 넓은 일과 시스템 역량
 - [[ai-agent]] — 병렬로 다루는 대상의 정의와 권한 문제
 - [[closing-the-loop]] — 이 방식의 핵심 원칙
 - [[vibe-coding]] — 구분하려는 대상
@@ -74,3 +79,4 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-02-y-combinator-cursor-for-product-managers|Cursor for Product Managers (2026-02-02)]]
+- [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]

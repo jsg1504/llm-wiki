@@ -3,7 +3,7 @@ title: AI Agent
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding]
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -66,6 +66,10 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 [[openclaw]]는 만들지 않은 기능을 스스로 해결하는 과정에서 컴퓨터에 있던 API key를 찾아 썼다 ([1:19:04](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4744s)). 자율성이 커질 때 권한을 어떻게 제한할지 묻게 하는 사례다.
 
+## 여러 agent를 다룰 때
+
+[[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|Grady Booch 인터뷰]]는 여러 agent의 문제가 이미 다뤄진 적이 있으므로 시스템 이론을 보라고 한다. Minsky의 Society of Mind를 여러 agent를 시스템으로 설계하는 길잡이로 든다 ([1:11:47](https://www.youtube.com/watch?v=OfMAtaocvJw&t=4307s)). 구체적인 설계 방법은 설명하지 않는다. [[software-engineering]] 참조.
+
 ## 해석: LLM과 agent 사이
 
 > 💭 Claude의 해석이며 영상의 주장이 아니다.
@@ -76,6 +80,7 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 ## Related
 
+- [[software-engineering]] — 자동화의 범위와 시스템 역량
 - [[openclaw]] — 자율성의 힘과 권한 위험을 보여주는 사례
 - [[agentic-engineering]] — 여러 agent를 병렬로 쓰는 개발 방식
 - [[agent-evaluation]] — agent가 올바른 도구를 골랐는지 채점
@@ -88,3 +93,4 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
+- [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]

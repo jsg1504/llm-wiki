@@ -33,6 +33,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]] — demo와 운영의 구분에 가까운 수명의 구분
 - [[vibe-coding]] — 정의, 맞는 일과 피할 일, 단계별 안전장치
 - [[agentic-engineering]] — 구분의 기준, spec 쟁점
 - [[agent-evaluation]] — 별도 agent의 검토
