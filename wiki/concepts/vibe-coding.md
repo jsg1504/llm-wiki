@@ -3,7 +3,7 @@ title: Vibe Coding
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
 tags: [vibe-coding, coding-agent]
 status: draft
 ---
@@ -24,6 +24,12 @@ status: draft
 - **범위를 넘을 수 있다.** LLM이 파일 하나 대신 세 개를 고칠 수 있어 guardrail이 필요하다 ([8:40](https://www.youtube.com/watch?v=YXOipluh87g&t=520s)).
 - **자동 승인은 환경을 가린다.** 확인 없이 실행하는 `yolo` flag는 lab·비운영 환경에 적합하고, 그 밖에서는 주의해야 한다 ([2:06](https://www.youtube.com/watch?v=YXOipluh87g&t=126s)).
 
+## Agentic engineering과의 구분
+
+Peter Steinberger는 vibe coding이라는 말을 좋아하지 않으며 자신의 방식을 [[agentic-engineering]]이라 부른다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]], [54:08](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3248s), [54:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3281s)). 사람들이 vibe coding을 하면서 PR의 전반적인 코드 품질이 많이 떨어졌고, 전체 설계를 이해하지 못하면 agent를 이끌기 어렵다고 본다 ([1:37:31](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5851s)).
+
+[[2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Google Cloud 영상]]은 vibe coding을 익힐 기술로 소개하므로 ([0:30](https://www.youtube.com/watch?v=YXOipluh87g&t=30s)), 같은 말의 **쓰임이 다르다.**
+
 ## 어디까지 LLM으로 충분한가
 
 [[2026-01-26-ibm-technology-agents-vs-llms|IBM 영상]]은 특정 작업 하나를 하는 snippet 생성에는 LLM을 ([3:52](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=232s), [4:25](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=265s)), 디버깅·테스트·GitHub 배포에는 [[ai-agent]]를 권한다 ([4:25](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=265s)).
@@ -41,6 +47,7 @@ status: draft
 
 ## Related
 
+- [[agentic-engineering]] — 구조를 설계하고 검증 loop를 두는 방식
 - [[ai-agent]] — LLM으로 충분한 작업과 agent가 필요한 작업의 구분
 - [[context-engineering]] — vibe coding의 이탈을 줄이는 사전 지침
 - [[agent-evaluation]] — 만든 agent를 배포 전에 검사하는 방법
@@ -48,3 +55,4 @@ status: draft
 ## Sources
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-26-ibm-technology-agents-vs-llms|AI Agents vs. LLMs (2026-01-26)]]
+- [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]

@@ -3,7 +3,7 @@ title: Context Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
 tags: [context-engineering, guardrails, memory]
 status: draft
 ---
@@ -28,6 +28,14 @@ status: draft
 - **규칙 파일:** `GEMINI.md`는 프로젝트 루트에 두는 코딩 지침이다. Gemini CLI가 자동으로 찾아 working memory에 로드한다 ([9:44](https://www.youtube.com/watch?v=YXOipluh87g&t=584s)).
 - **담은 내용:** 시연에서는 type hinting, docstring, naming convention, dependency 관리 같은 Python 모범 사례를 넣는다 ([9:44](https://www.youtube.com/watch?v=YXOipluh87g&t=584s)).
 
+## 대화와 참조로 맥락을 주는 방법
+
+Peter Steinberger는 context engineering이라는 말로 설명하지는 않지만, 모델에 맥락을 주는 방법을 말한다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]).
+
+- **대화:** session마다 모델은 제품을 모르는 상태로 시작하므로 길잡이를 주고 선택지를 논의한다 ([47:45](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2865s)).
+- **다른 프로젝트 참조:** 이미 문제를 해결한 폴더를 보게 한다. 다시 설명하다 생기는 실수를 줄인다 ([1:41:03](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6063s), [1:41:33](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6093s)).
+- **agent에 맞춘 구조:** 사람이 좋아하는 방식보다 모델이 다루기 쉬운 codebase를 설계한다 ([1:36:30](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5790s)).
+
 ## 해석: 지침과 강제의 구분
 
 > 💭 Claude의 해석이며 영상의 주장이 아니다.
@@ -36,8 +44,11 @@ status: draft
 
 ## Related
 
+- [[ai-agent]] — 지침과 맥락을 받는 대상
+- [[agentic-engineering]] — 사전 설계를 덜 하고 대화로 계획하는 방식
 - [[vibe-coding]] — context engineering이 이탈을 줄이려는 대상
 - [[agent-evaluation]] — 지침이 지켜졌는지 사후에 검사하는 수단
 
 ## Sources
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
+- [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]

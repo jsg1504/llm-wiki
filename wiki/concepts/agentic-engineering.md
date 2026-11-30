@@ -1,0 +1,63 @@
+---
+title: Agentic Engineering
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent]
+tags: [agentic-engineering, coding-agent, workflow]
+status: draft
+---
+
+# Agentic Engineering
+
+> 사람이 구조와 방향을 설계하고 agent가 구현과 검증을 맡는 개발 방식. Peter Steinberger가 자신의 방식에 붙인 이름이다.
+
+## Definition
+
+그는 vibe coding이라는 말을 좋아하지 않으며 자신이 하는 일을 agentic engineering이라 부른다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]], [54:08](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3248s), [54:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3281s)). 이 페이지는 **한 사람의 방식**을 기록한 것이며 표준 정의가 아니다.
+
+## 작업 방식
+
+- **구조를 본다.** 많은 코드는 plumbing이라 다 읽지 않지만 ([42:04](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2524s)), 구조에는 신경을 많이 쓴다 ([41:32](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2492s)). 줄 단위가 아니라 시스템을 이해하며 설계한다 ([48:47](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2927s)).
+- **대화로 계획한다.** 선택지를 논의하고 "build"라고 할 때 만들게 한다 ([47:45](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2865s), [48:16](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2896s)).
+- **병렬로 돌린다.** 5~10개 agent를 쓰고 ([46:11](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2771s)), 한 작업이 도는 동안 다른 작업으로 옮겨 다닌다 ([55:12](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3312s)).
+- **loop를 닫는다.** [[closing-the-loop]] 참조.
+- **prompt를 검토한다.** PR의 코드보다 prompt를 더 많이 읽는다 ([1:47:55](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6475s)). PR은 다시 쓰다시피 한다 ([1:37:31](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5851s)).
+- **local gate를 쓴다.** lint, build, check, 전체 테스트를 local에서 통과하면 merge한다 ([1:39:09](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5949s)).
+
+## 사전 설계를 어디까지 하는가
+
+- **이 영상:** 여전히 계획하지만 비중이 줄었다. 시도하고 결과를 보는 비용이 낮아졌기 때문이다 ([1:11:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4301s)). 만들기 전에는 무엇을 원하는지 알기 어렵다고 본다 ([1:13:15](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4395s)).
+- **비판:** 몇 시간 spec을 쓰고 하루 동안 만들게 하는 방식을 waterfall에 빗대며 자신에게는 맞지 않는다고 한다 ([1:09:24](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4164s), [1:09:55](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4195s)).
+- **[[2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Google Cloud 영상]]:** 개발 전 설계 문서로 목표를 명확히 한다 ([9:12](https://www.youtube.com/watch?v=YXOipluh87g&t=552s)). [[context-engineering]] 참조. 서로 부정하는 주장은 아니며 **강조점이 다르다.**
+
+## 비용과 조건
+
+- 여러 agent를 오가는 일은 정신적으로 더 힘들다 ([54:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3281s)).
+- 기술을 시험하며 배우는 시간이 필요하다. 하루쯤 써 보고 판단하는 것은 부족하다고 본다 ([1:05:51](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3951s)).
+- 시스템에 대한 지식이 있어야 맞는 질문을 할 수 있다 ([51:46](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3106s) ~ [52:47](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3167s)).
+
+## 진행자의 단서
+
+OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 들으라고 한다. 이 방식이 운영 코드로 퍼질 수 있지만, 그때는 리뷰와 검증이 훨씬 더 중요해질 것으로 본다 ([1:53:28](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6808s)).
+
+## 해석: 일반화할 때 주의할 점
+
+> 💭 Claude의 해석이며 영상의 주장이 아니다.
+
+- **읽지 않는 것과 검토하지 않는 것은 다르다.** 본인도 PR 검토에 시간을 많이 쓴다 ([1:06:22](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3982s)). 검토가 설계 판단과 실행 검증으로 옮겨갔다.
+- **commit 수는 약한 근거다.** 하루 600 commit은 본인의 말이고 ([1:43:07](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6187s)), 측정된 품질 자료는 없다.
+- **숙련자 편향이 있다.** 제품과 팀을 오래 이끈 사람의 경험이다.
+
+## Related
+
+- [[ai-agent]] — 병렬로 다루는 대상의 정의와 권한 문제
+- [[closing-the-loop]] — 이 방식의 핵심 원칙
+- [[vibe-coding]] — 구분하려는 대상
+- [[context-engineering]] — agent에게 지침과 맥락을 주는 일
+- [[openclaw]] — 이 방식으로 만든 제품
+
+## Sources
+
+- [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
+- [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]

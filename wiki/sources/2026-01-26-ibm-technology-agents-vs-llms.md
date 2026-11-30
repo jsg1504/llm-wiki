@@ -35,6 +35,7 @@ status: mature
 
 ## Connections
 
+- [[openclaw]] — 이 영상이 말하는 자율성의 실제 사례
 - [[ai-agent]] — 정의와 LLM/agent 선택 기준
 - [[vibe-coding]] — snippet 생성과 테스트·배포의 구분
 - [[agent-evaluation]] — 도구를 스스로 고르는 시스템의 채점

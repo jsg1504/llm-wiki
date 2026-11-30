@@ -37,6 +37,8 @@ status: mature
 
 ## Connections
 
+- [[agentic-engineering]] — 사전 설계에 대한 강조점의 비교
+- [[closing-the-loop]] — 판정(평가)과 반복 수정의 비교
 - [[ai-agent]] — 자체 MCP 서버의 도구를 쓰는 agent의 예
 - [[vibe-coding]] — 정의, 시연, 되돌릴 장치
 - [[context-engineering]] — 세 수준의 지침

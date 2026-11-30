@@ -3,7 +3,7 @@ title: AI Agent
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent]
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -48,6 +48,21 @@ status: draft
 
 [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Google Cloud 영상]]의 agent는 자체 MCP 서버에 정의된 도구를 `MCPToolset`으로 연결해 쓴다 ([10:18](https://www.youtube.com/watch?v=YXOipluh87g&t=618s)). MCP의 정의는 [[glossary]] 참조.
 
+### 열린 쟁점: CLI 대 MCP
+
+Peter Steinberger는 MCP보다 CLI를 선호한다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]).
+
+- **MCP의 문제로 드는 것:** session을 시작할 때 모든 함수와 설명을 미리 로드한다 ([1:22:19](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4939s)). 결과를 거를 수 없어 불필요한 내용이 context에 쌓이고 ([1:22:49](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4969s)), 호출을 script로 연결할 수 없다 ([1:23:21](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5001s)).
+- **CLI의 장점으로 드는 것:** 모델이 bash를 잘 쓰고 ([1:22:19](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4939s)) 필요한 부분만 거를 수 있다 ([1:22:49](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4969s)).
+- **인정하는 점:** MCP 덕분에 기업들이 API를 더 열었다 ([1:21:45](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4905s)).
+- **진행자의 반론:** 필요한 도구를 찾아 로드하는 방식 등으로 시간이 지나면 풀릴 문제일 수 있다 ([1:23:21](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5001s), [1:23:52](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5032s)).
+
+첫 영상은 둘을 비교하지 않으므로 모순은 아니다. 비교하는 소스가 더 쌓이면 다시 판단한다.
+
+## 자율성과 권한
+
+[[openclaw]]는 만들지 않은 기능을 스스로 해결하는 과정에서 컴퓨터에 있던 API key를 찾아 썼다 ([1:19:04](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4744s)). 자율성이 커질 때 권한을 어떻게 제한할지 묻게 하는 사례다.
+
 ## 해석: LLM과 agent 사이
 
 > 💭 Claude의 해석이며 영상의 주장이 아니다.
@@ -58,6 +73,8 @@ status: draft
 
 ## Related
 
+- [[openclaw]] — 자율성의 힘과 권한 위험을 보여주는 사례
+- [[agentic-engineering]] — 여러 agent를 병렬로 쓰는 개발 방식
 - [[agent-evaluation]] — agent가 올바른 도구를 골랐는지 채점
 - [[context-engineering]] — agent에게 주는 지침
 - [[vibe-coding]] — agent로 코드를 만드는 방식
@@ -66,3 +83,4 @@ status: draft
 
 - [[wiki/sources/2026-01-26-ibm-technology-agents-vs-llms|AI Agents vs. LLMs (2026-01-26)]]
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
+- [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]

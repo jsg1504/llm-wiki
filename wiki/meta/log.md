@@ -53,3 +53,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[vibe-coding]], [[agent-evaluation]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]] (Connections), [[index]], [[glossary]] (LLM), 2026_ai_agent_videos_monthly.md (2/232)
 - contradictions: 없음 (첫 영상의 agent 제작 안내와 이 영상의 필요 여부 질문은 서로 다른 질문)
 - notes: Claude의 비판 3개(중간 선택지 부재, 비용·위험 누락, 비유의 불일치)를 해석으로 표시해 남김. workflow 독립 페이지는 다루는 소스가 나올 때까지 보류.
+
+## [2026-11-30 23:34] ingest | The creator of OpenClaw: "I ship code I don't read"
+- source: [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]
+- created: [[closing-the-loop]], [[agentic-engineering]], [[openclaw]]
+- updated: [[ai-agent]], [[vibe-coding]], [[context-engineering]] (지난 ingest의 역링크 포함), [[agent-evaluation]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-26-ibm-technology-agents-vs-llms]] (Connections), [[index]], [[glossary]] (CLI), 2026_ai_agent_videos_monthly.md (3/232)
+- contradictions: 없음. CLI 대 MCP는 첫 영상이 둘을 비교하지 않으므로 열린 쟁점으로, CI 위치와 사전 설계는 차이로 기록.
+- notes: 자동 자막. 광고 속 주장은 제외. 조직 전망은 근거 데이터가 없어 source 페이지에만 기록. Peter Steinberger·Codex·Claude Code 독립 페이지는 보류.

@@ -3,7 +3,7 @@ title: Agent Evaluation
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
 tags: [agent-evaluation, testing, ci]
 status: draft
 ---
@@ -27,6 +27,22 @@ status: draft
 - **수동에서 자동으로 옮긴다.** `adk eval`은 수동 확인에 좋고, CI에는 pytest로 자동화한다. 둘은 같은 `AgentEvaluator` 라이브러리를 쓴다 ([12:41](https://www.youtube.com/watch?v=YXOipluh87g&t=761s)).
 - **통과해야 빌드한다.** Cloud Build가 pytest를 실행하고, 통과하면 container를 빌드해 Artifact Registry에 저장한다 ([13:11](https://www.youtube.com/watch?v=YXOipluh87g&t=791s)).
 
+## 관문을 어디에 두는가
+
+| | Google Cloud 영상 | Peter Steinberger ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]) |
+|---|---|---|
+| 장소 | Cloud Build | local |
+| 검사 | pytest로 agent 평가 ([12:41](https://www.youtube.com/watch?v=YXOipluh87g&t=761s)) | lint, build, check, 전체 테스트 ([1:39:09](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5949s)) |
+| 통과하면 | container 빌드 ([13:11](https://www.youtube.com/watch?v=YXOipluh87g&t=791s)) | merge ([1:39:09](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5949s)) |
+
+둘 다 테스트를 관문으로 쓰고 장소가 다르다. Peter Steinberger는 원격 CI를 기다리는 시간을 피하려 하며, main이 가끔 어긋나는 것을 감수한다 ([1:38:38](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5918s), [1:39:09](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5949s)). 검사 대상도 달라서, 앞은 **agent의 행동**이고 뒤는 **agent가 만든 코드**다.
+
+## 해석: 판정과 반복 수정
+
+> 💭 Claude의 해석이며 영상들의 주장이 아니다.
+
+평가는 통과 여부를 **판정**하고, [[closing-the-loop]]는 결과를 보고 **스스로 고치게** 한다. 차이는 검증의 강도가 아니라 쓰임이다.
+
 ## 해석: 왜 도구 선택을 채점하는가
 
 > 💭 Claude의 해석이며 영상들의 주장이 아니다.
@@ -41,6 +57,7 @@ status: draft
 
 ## Related
 
+- [[closing-the-loop]] — 결과를 보고 스스로 고치는 반복
 - [[ai-agent]] — 평가 대상의 정의와 선택 기준
 - [[vibe-coding]] — 평가가 필요한 개발 방식
 - [[context-engineering]] — 평가 전에 주는 지침
@@ -48,3 +65,4 @@ status: draft
 ## Sources
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-26-ibm-technology-agents-vs-llms|AI Agents vs. LLMs (2026-01-26)]]
+- [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]

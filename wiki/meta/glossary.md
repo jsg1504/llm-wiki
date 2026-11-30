@@ -30,6 +30,7 @@ status: draft
 ## 도메인 용어
 
 - **ADK (Agent Development Kit)** — agent 제작 도구. 영상에서는 MCP 도구 정의와 `adk eval` 평가에 쓴다 ([[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]], [10:18](https://www.youtube.com/watch?v=YXOipluh87g&t=618s), [11:37](https://www.youtube.com/watch?v=YXOipluh87g&t=697s)). [[agent-evaluation]] 참조.
+- **CLI (Command Line Interface)** — 터미널에서 명령으로 쓰는 도구. 영상에서는 agent가 bash로 쓰는 도구 형태로 MCP와 비교한다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]], [1:22:19](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4939s), [1:22:49](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4969s)). [[ai-agent]] 참조.
 - **Gemini CLI** — Gemini 모델을 터미널에서 자연어로 쓰는 AI 도구 ([[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]], [1:35](https://www.youtube.com/watch?v=YXOipluh87g&t=95s)). [[vibe-coding]] 참조.
 - **LLM (Large Language Model)** — 질문 답변, 글 생성, 요약, 번역을 한 번에 처리하는 모델 ([[2026-01-26-ibm-technology-agents-vs-llms]], [1:07](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=67s)). agent와의 구분은 [[ai-agent]] 참조.
 - **MCP (Model Context Protocol)** — MCP 서버를 통해 agent가 외부 도구·서비스와 상호작용하게 한다 ([[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]], [4:21](https://www.youtube.com/watch?v=YXOipluh87g&t=261s)).
