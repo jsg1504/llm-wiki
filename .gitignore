@@ -18,3 +18,6 @@ Thumbs.db
 
 # Claude Code 로컬 설정 (개인 settings.json은 별도)
 .claude/settings.local.json
+
+# 영상 transcript 전문 (저작권 — 로컬에만 보관)
+raw/videos/
