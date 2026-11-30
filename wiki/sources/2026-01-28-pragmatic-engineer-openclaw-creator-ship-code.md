@@ -44,6 +44,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Connections
 
+- [[2026-02-19-ibm-technology-architect-secure-agents]] — API key 일화에 대입할 과도한 접근과 sandbox
 - [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — plan mode와 spec에 대한 다른 사례
 - [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — API key 일화와 공개 Discord에 대입할 원칙
 - [[agent-security]] — API key 일화

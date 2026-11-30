@@ -102,3 +102,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[context-engineering]], [[agentic-engineering]], [[ai-agent]], [[closing-the-loop]], [[software-engineering]], [[agent-security]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-02-02-y-combinator-cursor-for-product-managers]]·[[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]]·[[2026-02-10-ibm-technology-securing-agents-zero-trust]] (Connections), [[index]], [[glossary]] (latent demand, plan mode, scaffolding, subagent), 2026_ai_agent_videos_monthly.md (9/232)
 - contradictions: 등록 없음. 직함의 전망과 plugins 사례는 [[software-engineering]]과 [[agentic-engineering]]의 열린 쟁점에 기록.
 - notes: 자동 자막. 제작자와 정리한 Claude의 이해관계를 명시. 사내 자체 집계 수치는 source 페이지와 [[claude-code]]의 주의점에만 기록. Boris Cherny·Anthropic·Cowork·subagent·MCP 독립 페이지는 보류.
+
+## [2026-11-30 23:57] ingest | Guide to Architect Secure AI Agents
+- source: [[2026-02-19-ibm-technology-architect-secure-agents]]
+- created: 없음 (source 페이지만)
+- updated: [[agent-security]], [[agent-evaluation]], [[ai-agent]], [[openclaw]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-02-10-ibm-technology-securing-agents-zero-trust]] (Connections), [[index]], [[glossary]] (DevSecOps, drift, RBAC, sandbox), 2026_ai_agent_videos_monthly.md (10/232)
+- contradictions: 없음. 평가의 강조점 차이는 [[agent-evaluation]]에 기록.
+- notes: 02-10과 발표자·조직이 같아 독립된 확인으로 세지 않음. IBM과 Anthropic의 guide를 소개하는 영상이라 Claude의 이해관계도 명시. sandbox·NHI·IAM·MCP 독립 페이지는 보류.

@@ -5,7 +5,7 @@ subtype: product
 aliases: [clawdbot, moltbot]
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-02-19-ibm-technology-architect-secure-agents]
 tags: [openclaw, ai-agent, personal-assistant, security]
 status: draft
 ---
@@ -68,6 +68,10 @@ status: draft
 
 [[2026-02-10-ibm-technology-securing-agents-zero-trust|IBM zero trust 영상]]은 OpenClaw를 다루지 않지만, agent의 권한을 필요할 때만 주고 ([8:26](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=506s)) API key를 코드 대신 vault에 두라고 한다 ([8:59](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=539s)). 이미 침해됐다고 가정하고 설계하라는 원칙도 든다 ([2:12](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=132s)). 위 사례에 대입한 해석은 [[agent-security]] 참조.
 
+[[2026-02-19-ibm-technology-architect-secure-agents|IBM 안전한 agent 설계 영상]]도 OpenClaw를 다루지 않지만, 과도한 접근과 스스로 하는 권한 상승을 위협으로 들고 ([4:37](https://www.youtube.com/watch?v=UMYtqHptYvA&t=277s)) sandbox에서 실행하라고 한다 ([6:12](https://www.youtube.com/watch?v=UMYtqHptYvA&t=372s)).
+
+> 💭 Claude의 해석: key 사례는 권한 상승보다 **과도한 접근**에 가깝다. 이미 닿을 수 있던 자격 증명을 썼기 때문이다. sandbox로 실행해도 key가 안에 있으면 같은 문제가 남는다.
+
 ## Related
 
 - [[agent-security]] — 자격 증명과 접근 범위의 통제
@@ -83,3 +87,4 @@ status: draft
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
 - [[wiki/sources/2026-02-10-ibm-technology-securing-agents-zero-trust|Securing AI Agents with Zero Trust (2026-02-10)]]
+- [[wiki/sources/2026-02-19-ibm-technology-architect-secure-agents|Guide to Architect Secure AI Agents (2026-02-19)]]

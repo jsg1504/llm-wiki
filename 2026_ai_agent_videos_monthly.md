@@ -263,7 +263,7 @@
 - [ ] **2026-02-24** · Google Cloud Tech — [Google Cloud Live: Getting started with Antigravity](https://www.youtube.com/watch?v=9eesXjCHlOo) (`Coding agent, Agentic engineering`)
 - [ ] **2026-02-23** · The Pragmatic Engineer — [OpenAI: How AI is reshaping the craft of building software - The Pragmatic Summit](https://www.youtube.com/watch?v=Bo6Gtq3nMXc) (`Coding agent, Agentic engineering`)
 - [ ] **2026-02-21** · Y Combinator — [The AI Agent Economy Is Here](https://www.youtube.com/watch?v=Q8wVMdwhlh4) (`AI agent, Coding agent, Vibe coding`)
-- [ ] **2026-02-19** · IBM Technology — [Guide to Architect Secure AI Agents: Best Practices for Safety](https://www.youtube.com/watch?v=UMYtqHptYvA) (`AI agent`)
+- [x] **2026-02-19** · IBM Technology — [Guide to Architect Secure AI Agents: Best Practices for Safety](https://www.youtube.com/watch?v=UMYtqHptYvA) (`AI agent`)
 - [x] **2026-02-17** · Y Combinator — [Inside Claude Code With Its Creator Boris Cherny](https://www.youtube.com/watch?v=PQU9o_5rHC4) (`Coding agent, Agentic engineering`)
 - [x] **2026-02-10** · IBM Technology — [Securing AI Agents with Zero Trust](https://www.youtube.com/watch?v=d8d9EZHU7fw) (`AI agent`)
 - [x] **2026-02-07** · Y Combinator — [OpenClaw Creator: Why 80% Of Apps Will Disappear](https://www.youtube.com/watch?v=4uzGDAoNOZc) (`AI agent, Coding agent`)

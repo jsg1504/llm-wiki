@@ -3,7 +3,7 @@ title: AI Agent
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -24,6 +24,8 @@ status: draft
 | 관계 | — | 보통 내부에서 LLM을 씀 |
 
 [[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 coding agent의 동작을 이해·추론한 뒤 도구로 행동하는 loop로 설명하며 "React framework"에 바탕을 둔다고 말한다 ([2:34](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=154s)). ReAct로 보이지만 확정할 수 없다 (자막 확인 필요).
+
+[[2026-02-19-ibm-technology-architect-secure-agents|IBM 안전한 agent 설계 영상]]은 agent를 상황을 파악하고 목표와 제약을 추론해 도구와 서비스로 행동하는 시스템으로 설명하고, "models, using tools in a loop"라는 정의도 소개한다 ([0:00](https://www.youtube.com/watch?v=UMYtqHptYvA&t=0s)). 같은 입력에도 다른 결정을 할 수 있는 확률적 시스템으로 본다 ([1:22](https://www.youtube.com/watch?v=UMYtqHptYvA&t=82s)).
 
 ## 언제 무엇을 쓰는가
 
@@ -69,7 +71,7 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 제작자는 이 일을 다시 말하며, 코딩 능력이 현실의 문제에도 적용되는 창의적 문제 해결 능력이라고 본다 ([[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]], [9:14](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=554s), [9:44](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=584s)). 공개 채널에서 주인의 말만 듣게 한 방식과 그 한계는 [[openclaw]] 참조.
 
-[[2026-02-10-ibm-technology-securing-agents-zero-trust|IBM zero trust 영상]]은 agent의 새 능력마다 공격 표면이 늘어난다고 보고 ([0:00](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=0s)), agent마다 고유한 자격 증명과 필요할 때만 주는 권한을 권한다 ([8:26](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=506s)). 위협과 방어는 [[agent-security]] 참조.
+[[2026-02-10-ibm-technology-securing-agents-zero-trust|IBM zero trust 영상]]은 agent의 새 능력마다 공격 표면이 늘어난다고 보고 ([0:00](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=0s)), agent마다 고유한 자격 증명과 필요할 때만 주는 권한을 권한다 ([8:26](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=506s)). 같은 발표자의 [[2026-02-19-ibm-technology-architect-secure-agents|IBM 안전한 agent 설계 영상]]은 과도한 접근과 스스로 하는 권한 상승도 위협으로 든다 ([4:37](https://www.youtube.com/watch?v=UMYtqHptYvA&t=277s)). 위협과 방어는 [[agent-security]] 참조.
 
 ## 여러 agent를 다룰 때
 
@@ -107,3 +109,4 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
 - [[wiki/sources/2026-02-10-ibm-technology-securing-agents-zero-trust|Securing AI Agents with Zero Trust (2026-02-10)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
+- [[wiki/sources/2026-02-19-ibm-technology-architect-secure-agents|Guide to Architect Secure AI Agents (2026-02-19)]]
