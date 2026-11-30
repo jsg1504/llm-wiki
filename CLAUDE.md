@@ -18,11 +18,12 @@ This file is the **schema** for this LLM-maintained knowledge base. Read it befo
 
 ### 1.1 `raw/` — 원본 소스 (UNTOUCHABLE)
 
-- **절대 수정/삭제하지 않는다.** Claude는 `raw/`에서 **읽기만** 수행한다.
+- **절대 수정/삭제하지 않는다.** Claude는 `raw/`에서 **읽기만** 수행한다. 유일한 예외는 `scripts/fetch-video.py`로 `raw/videos/`에 **새** transcript를 추가하는 것이다 (덮어쓰기·수정·삭제 불가).
 - 하위 분류:
   - `raw/articles/` — 웹 클리핑, 블로그 포스트 (Obsidian Web Clipper 등)
   - `raw/papers/` — 논문 PDF/Markdown
   - `raw/notes/` — 사용자가 직접 적은 메모, 미팅 노트
+  - `raw/videos/` — YouTube transcript (`YYYY-MM-DD-<channel>-<slug>.md`). 저작권 때문에 git에 올리지 않는다
   - `raw/assets/` — 이미지, 다이어그램 (마크다운에서 참조)
 - 파일명 규칙: `YYYY-MM-DD-slug.md` (예: `2026-04-04-karpathy-llm-wiki.md`)
 - 가능하면 frontmatter에 `source_url`, `author`, `date`, `tags`를 기록한다.
