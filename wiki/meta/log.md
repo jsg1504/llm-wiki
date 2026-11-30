@@ -116,3 +116,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[ai-agent]], [[agent-security]], [[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]]·[[2026-02-17-y-combinator-inside-claude-code-boris-cherny]]·[[2026-02-10-ibm-technology-securing-agents-zero-trust]] (Connections), [[index]], [[glossary]] (MoltBook, swarm intelligence), 2026_ai_agent_videos_monthly.md (11/232)
 - contradictions: 없음. 사람의 도구와 agent용 도구는 [[ai-agent]]에 강조점의 차이로 기록.
 - notes: 자동 자막. YC 회사의 사례가 중심이라 이해관계를 명시. swarm과 AGI 전망은 source 페이지에만 기록. "Netlify"·"LLM.text"는 원문대로 두고 확인 필요로 표시. agent economy·agent experience·MoltBook·swarm intelligence 독립 페이지는 보류.
+
+## [2026-12-01 00:02] ingest | OpenAI: How AI is reshaping the craft of building software
+- source: [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]]
+- created: 없음 (source 페이지만)
+- updated: [[agentic-engineering]], [[closing-the-loop]], [[agent-evaluation]], [[software-engineering]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-02-02-y-combinator-cursor-for-product-managers]]·[[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]]·[[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] (Connections), [[index]], [[glossary]] (Codex), 2026_ai_agent_videos_monthly.md (12/232)
+- contradictions: 등록 없음. 코드 읽기와 역할, 변화의 속도는 시점과 대상이 달라 동시에 성립.
+- notes: 자동 자막. 화자가 분명하지 않은 발언은 발표자로 표기. OpenAI와 정리한 Claude의 이해관계를 명시. 측정되지 않은 수치는 쓰지 않음. Codex 독립 페이지는 09-09 전용 영상까지 보류.

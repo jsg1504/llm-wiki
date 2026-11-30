@@ -42,6 +42,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]] — 다른 회사의 병렬 구현과 역할
 - [[2026-02-21-y-combinator-agent-economy]] — agent의 관점에서 만들라는 권고
 - [[claude-code]] — 제품의 유래와 원칙
 - [[context-engineering]] — 최소한의 지침, scaffolding

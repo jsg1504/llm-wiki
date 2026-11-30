@@ -2,7 +2,7 @@
 title: "The third golden age of software engineering – thanks to AI, with Grady Booch"
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 source_file: ../../raw/videos/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch.md
 source_url: https://www.youtube.com/watch?v=OfMAtaocvJw
 author: The Pragmatic Engineer
@@ -43,6 +43,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]] — 기본기와 본 적 없는 속도
 - [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — 코딩과 직함에 대한 다른 전망
 - [[software-engineering]] — 정의, 추상화의 역사, 자동화 범위 논쟁
 - [[agentic-engineering]] — 시스템 이해라는 공통점

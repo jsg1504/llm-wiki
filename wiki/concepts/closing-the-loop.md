@@ -2,8 +2,8 @@
 title: Closing the Loop
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
+updated: 2026-12-01
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]
 tags: [closing-the-loop, verification, testing]
 status: draft
 ---
@@ -42,6 +42,10 @@ Peter Steinberger는 coding agent를 잘 쓰는 "큰 비결"로 loop를 닫는 �
 
 [[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]는 한 engineer의 사례를 든다. 기능을 넣기 전에 Claude Code가 임의의 도구를 시험하고 동작을 확인할 수 있게 하는 PR을 먼저 올렸고, 그다음 Claude가 도구를 쓰게 했다 ([19:27](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1167s), [19:59](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1199s)).
 
+## 밤새 돌리는 QA
+
+[[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]은 Codex가 스스로 시험할 환경과 skill을 갖추고, 밤새 QA를 loop로 돌려 regression을 표시하게 한다고 말한다 ([9:20](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=560s)). 시험 기준을 누가 쓰는지와 찾아낸 결함의 수는 나오지 않는다.
+
 ## 평가와의 구분
 
 > 💭 Claude의 해석이며 영상들의 주장이 아니다.
@@ -59,6 +63,8 @@ Peter Steinberger는 coding agent를 잘 쓰는 "큰 비결"로 loop를 닫는 �
 
 loop는 측정하는 것만 보장한다. 테스트도 모델이 쓰므로 ([1:02:38](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3758s), [1:03:08](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3788s)) 빠진 요구사항, 보안, 장기 유지보수는 통과할 수 있다.
 
+입출력만 보고 코드를 보지 않게 된다는 [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]의 전망도 ([28:21](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1701s)) 같은 한계를 물려받는다. 명세에 없는 요구사항과 장기 유지보수는 입출력에 드러나지 않을 수 있다.
+
 ## Related
 
 - [[claude-code]] — 검증 도구를 먼저 준 사례
@@ -73,3 +79,4 @@ loop는 측정하는 것만 보장한다. 테스트도 모델이 쓰므로 ([1:0
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
+- [[wiki/sources/2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI: How AI is reshaping the craft (2026-02-23)]]

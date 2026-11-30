@@ -2,8 +2,8 @@
 title: Software Engineering
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
-sources: [2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
+updated: 2026-12-01
+sources: [2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]
 tags: [software-engineering, abstraction, history, automation]
 status: draft
 ---
@@ -60,13 +60,27 @@ Grady Booch는 software engineering을 정적·동적 힘의 균형을 잡아 �
 - **옮겨 갈 곳:** 프로그램과 앱에서 시스템으로 ([1:08:37](https://www.youtube.com/watch?v=OfMAtaocvJw&t=4117s)). 복잡성과 여러 힘을 다루는 역량은 수요가 더 커질 수 있다고 본다 ([1:08:37](https://www.youtube.com/watch?v=OfMAtaocvJw&t=4117s)).
 - **공부할 것:** 시스템 이론 ([1:09:42](https://www.youtube.com/watch?v=OfMAtaocvJw&t=4182s)), 여러 agent를 다룬 기존 연구 ([1:11:47](https://www.youtube.com/watch?v=OfMAtaocvJw&t=4307s)). [[ai-agent]] 참조.
 
+### 초심자와 기본기
+
+[[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]은 기본기가 여전히 매우 중요하다고 본다. 전체 architecture를 설계하고 code review를 하며 ([15:50](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=950s)), codebase의 구조와 guardrail이 맞으면 신입도 매우 생산적이라고 한다 ([16:22](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=982s)). 뛰어난 신입 한 사람의 사례를 들 뿐 ([14:46](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=886s)) 기본기를 실제로 얻었는지 잰 자료는 없다.
+
+### 역할의 경계
+
+[[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]에 따르면 디자이너 ([7:16](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=436s))와 product manager도 코드를 쓴다 ([18:55](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1135s)). 그래도 사람이 쓰는 제품을 만드는 한 사람 디자이너와 product manager가 필요하다고 본다 ([18:25](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1105s)).
+
+> 💭 Claude의 해석: Boris Cherny는 software engineer라는 **직함**의 변화를, 이 대담은 사람 디자이너와 product manager의 **필요**를 말하므로 동시에 성립할 수 있다.
+
+### 증상으로 디버깅하기
+
+같은 대담은 추상화가 계속 올라간다고 보면서도 ([28:21](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1701s), [28:52](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1732s)), 복잡한 시스템은 디버깅하기 어려워 증상에 기대게 된다고 우려한다 ([28:52](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1732s)). 도구와 개발자가 이 일에 능해질 것이라고도 전망한다 ([29:25](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1765s)).
+
 ## 해석: 유추의 한계
 
 > 💭 Claude의 해석이며 영상의 주장이 아니다.
 
 - **compiler와 LLM은 다르다.** compiler는 정해진 의미를 보존하도록 설계되지만 LLM은 모호한 자연어를 해석한다. 추상화가 올라간 뒤에도 결과를 확인하는 [[closing-the-loop]]와 [[agent-evaluation]]이 필요한 이유로 읽을 수 있다.
 - **과거는 예측의 증거로 약하다.** 살아남은 직업의 역사에서 고른 사례다.
-- **기본기를 쌓는 길이 남은 질문이다.** 세부를 도구에 맡기면서 초심자가 기본기를 어떻게 얻을지는 깊이 다루지 않는다.
+- **기본기를 쌓는 길이 남은 질문이다.** 세부를 도구에 맡기면서 초심자가 기본기를 어떻게 얻을지는 Booch 인터뷰가 깊이 다루지 않는다. OpenAI Codex 팀 대담은 환경과 guardrail로 일부를 답하지만, 생산성과 기본기의 습득은 다르다.
 
 ## Related
 
@@ -83,3 +97,4 @@ Grady Booch는 software engineering을 정적·동적 힘의 균형을 잡아 �
 - [[wiki/sources/2026-02-02-y-combinator-cursor-for-product-managers|Cursor for Product Managers (2026-02-02)]]
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
+- [[wiki/sources/2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI: How AI is reshaping the craft (2026-02-23)]]

@@ -2,8 +2,8 @@
 title: Agent Evaluation
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-19-ibm-technology-architect-secure-agents]
+updated: 2026-12-01
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-19-ibm-technology-architect-secure-agents, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]
 tags: [agent-evaluation, testing, ci]
 status: draft
 ---
@@ -63,6 +63,8 @@ status: draft
 
 [[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 만든 agent와 **다른 agent**에게 바깥의 관점으로 코드를 보게 할 수 있다고 한다 ([5:48](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=348s)). 이는 코드 검토이며 시험 작성을 분리하라는 말은 아니다. 같은 모델이나 맥락을 쓰면 같은 실수를 놓칠 수 있어, 얼마나 독립적인지가 남은 질문이다.
 
+[[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]의 밤샘 QA에서도 Codex가 시험을 맡는다 ([9:20](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=560s)). 시험 기준을 누가 쓰는지 나오지 않아 독립성은 알 수 없다.
+
 ## Related
 
 - [[agent-security]] — 허용된 경로와 권한의 통제
@@ -77,3 +79,4 @@ status: draft
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-19-ibm-technology-architect-secure-agents|Guide to Architect Secure AI Agents (2026-02-19)]]
+- [[wiki/sources/2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI: How AI is reshaping the craft (2026-02-23)]]

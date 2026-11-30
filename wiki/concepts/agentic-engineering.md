@@ -2,8 +2,8 @@
 title: Agentic Engineering
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
+updated: 2026-12-01
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]
 tags: [agentic-engineering, coding-agent, workflow]
 status: draft
 ---
@@ -14,7 +14,7 @@ status: draft
 
 ## Definition
 
-그는 vibe coding이라는 말을 좋아하지 않으며 자신이 하는 일을 agentic engineering이라 부른다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]], [54:08](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3248s), [54:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3281s)). 이 페이지는 **한 사람의 방식**을 기록한 것이며 표준 정의가 아니다.
+그는 vibe coding이라는 말을 좋아하지 않으며 자신이 하는 일을 agentic engineering이라 부른다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]], [54:08](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3248s), [54:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3281s)). 이름과 아래 "작업 방식"은 **한 사람의 방식**이며 표준 정의가 아니다. 뒤의 절에는 이 말을 쓰지 않는 다른 소스의 비슷하거나 다른 방식도 함께 적는다.
 
 ## 작업 방식
 
@@ -40,6 +40,20 @@ status: draft
   > 💭 Claude의 해석: 긴 spec을 넘기는 방식에 대한 비판의 반례가 될 수 있지만, 실패율과 비용이 없어 일반화할 수 없다.
 
 Peter Steinberger는 이런 방식이 누군가에게는 맞을 수도 있다고 하므로 ([1:09:24](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4164s)) IBM의 권고와 동시에 성립한다. 실제 결과를 비교한 소스가 더 쌓이면 다시 판단한다.
+
+### 설계 문서 대신 병렬 구현
+
+[[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]은 예전에는 설계 문서에서 대안을 논의했지만 ([6:45](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=405s)) 이제 여러 구현을 병렬로 만들어 더 나은 것으로 좁힌다고 한다 ([7:16](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=436s)).
+
+> 💭 Claude의 해석: 시도하고 결과를 보는 Peter Steinberger ([1:11:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4301s)), 시제품 20개를 만드는 Boris Cherny ([37:06](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=2226s))와 닮았다. 다만 모두 AI 도구에 깊이 관여한 쪽의 말이고, OpenAI 안에서는 token이 무제한이다 ([22:52](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1372s)). 비용 제약이 있는 조직에 그대로 옮기기 어렵다.
+
+## 옮겨 가는 병목
+
+[[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]에 따르면 Codex 팀의 병목은 코드 생성에서 code review로, 다시 사용자 필요를 더 빨리 이해하는 일로 옮겨 갔다 ([3:46](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=226s)). 앞으로는 통합과 배포, CI/CD도 병목이 될 것으로 본다 ([8:49](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=529s)).
+
+## 코드를 어디까지 보는가
+
+Peter Steinberger는 코드를 다 읽지 않는다 ([42:04](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2524s)). [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]의 발언은 **지금의 방식과 앞으로의 전망**으로 나누어 읽어야 한다. 지금은 architecture를 설계하고 code review를 하며, Codex에 모두 맡기고 눈감지 않는다 ([15:50](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=950s)). 앞으로는 올바름을 증명하거나 안전하게 제약하는 guardrail로 ([27:51](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1671s)) 코드를 보지 않고 입출력만 볼 수 있게 된다고 전망한다 ([28:21](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1701s)).
 
 ## 앞 단계: 무엇을 만들지 정하는 일
 
@@ -90,3 +104,4 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 - [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
+- [[wiki/sources/2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI: How AI is reshaping the craft (2026-02-23)]]

@@ -2,7 +2,7 @@
 title: "The creator of OpenClaw: \"I ship code I don't read\""
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 source_file: ../../raw/videos/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code.md
 source_url: https://www.youtube.com/watch?v=8lF7HmQ_RgY
 author: The Pragmatic Engineer
@@ -44,6 +44,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Connections
 
+- [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]] — 지금의 review와 코드를 보지 않는다는 전망
 - [[2026-02-19-ibm-technology-architect-secure-agents]] — API key 일화에 대입할 과도한 접근과 sandbox
 - [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — plan mode와 spec에 대한 다른 사례
 - [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — API key 일화와 공개 Discord에 대입할 원칙
