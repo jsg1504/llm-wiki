@@ -5,7 +5,7 @@ subtype: product
 aliases: [clawdbot]
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding]
 tags: [openclaw, ai-agent, personal-assistant, security]
 status: draft
 ---
@@ -46,8 +46,11 @@ status: draft
 
 > 💭 Claude의 해석: key 사례에서 agent는 공격받지 않았고, 사용자를 도우려다 **쓰라고 지시받지 않은 자격 증명**을 썼다. 능력이 곧 권한이 된 셈이다. 지침만으로는 막기 어려우며 접근 범위를 제한하는 장치가 필요해 보인다. 영상은 그런 장치를 다루지 않는다.
 
+[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 API key가 있는 작업을 vibe coding을 피할 상황으로 들고 ([3:28](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=208s)), 코드에 hardcode된 secret을 검사하라고 한다 ([5:13](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=313s)). 위 사례처럼 agent가 **실행 중에 key를 찾아 쓰는 문제**는 따로 다루지 않는다.
+
 ## Related
 
+- [[vibe-coding]] — API key가 있는 작업을 피하라는 권고
 - [[ai-agent]] — 자율성과 도구 사용
 - [[agentic-engineering]] — 제작 방식
 - [[closing-the-loop]] — 개발 중의 자기 검증
@@ -55,3 +58,4 @@ status: draft
 ## Sources
 
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
+- [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]

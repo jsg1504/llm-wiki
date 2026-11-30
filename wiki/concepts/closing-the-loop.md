@@ -3,7 +3,7 @@ title: Closing the Loop
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding]
 tags: [closing-the-loop, verification, testing]
 status: draft
 ---
@@ -34,6 +34,10 @@ Peter Steinberger는 coding agent를 잘 쓰는 "큰 비결"로 loop를 닫는 �
 - 검증하기 쉽도록 구조를 더 고민하게 된다 ([1:01:07](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3667s)).
 - 기능을 만들 때 "어떻게 테스트할까"를 함께 묻고, 더 쉽게 테스트할 구조로 바꾼다 ([1:03:08](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3788s)).
 
+## 테스트를 먼저 두기
+
+[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 구현 전에 테스트를 쓰거나 생성하는 test-driven development를 권하고 ([4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s)), 자동 테스트를 도구로 실행하게 한다 ([4:32](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=272s)). Peter Steinberger는 기능마다 테스트 방법을 묻고 모델이 테스트를 쓰게 하지만 ([1:03:08](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3788s)), 테스트를 먼저 써야 한다고 말하지는 않는다.
+
 ## 평가와의 구분
 
 > 💭 Claude의 해석이며 영상들의 주장이 아니다.
@@ -53,6 +57,7 @@ loop는 측정하는 것만 보장한다. 테스트도 모델이 쓰므로 ([1:0
 
 ## Related
 
+- [[vibe-coding]] — 실행하고 고치기를 되풀이하는 개발 방식
 - [[agentic-engineering]] — 이 원칙을 중심에 둔 작업 방식
 - [[agent-evaluation]] — 배포 전에 판정하는 검사
 - [[openclaw]] — 이 방식으로 만든 제품
@@ -61,3 +66,4 @@ loop는 측정하는 것만 보장한다. 테스트도 모델이 쓰므로 ([1:0
 
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
+- [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]

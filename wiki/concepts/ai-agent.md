@@ -3,7 +3,7 @@ title: AI Agent
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -22,6 +22,8 @@ status: draft
 | 도구 | 외부 도구가 필요 없는 작업에 권함 ([2:08](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=128s)) | 웹 검색, 코드 실행, 도구 사용 |
 | 자율성 | — | 스스로 수행 |
 | 관계 | — | 보통 내부에서 LLM을 씀 |
+
+[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 coding agent의 동작을 이해·추론한 뒤 도구로 행동하는 loop로 설명하며 "React framework"에 바탕을 둔다고 말한다 ([2:34](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=154s)). ReAct로 보이지만 확정할 수 없다 (자막 확인 필요).
 
 ## 언제 무엇을 쓰는가
 
@@ -56,8 +58,9 @@ Peter Steinberger는 MCP보다 CLI를 선호한다 ([[2026-01-28-pragmatic-engin
 - **CLI의 장점으로 드는 것:** 모델이 bash를 잘 쓰고 ([1:22:19](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4939s)) 필요한 부분만 거를 수 있다 ([1:22:49](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4969s)).
 - **인정하는 점:** MCP 덕분에 기업들이 API를 더 열었다 ([1:21:45](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4905s)).
 - **진행자의 반론:** 필요한 도구를 찾아 로드하는 방식 등으로 시간이 지나면 풀릴 문제일 수 있다 ([1:23:21](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5001s), [1:23:52](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5032s)).
+- **MCP를 권하는 쪽:** [[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 구현 중에 MCP를 쓰는 것이 유용하다고 한다 ([4:32](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=272s)). CLI와 비교하지는 않는다.
 
-첫 영상은 둘을 비교하지 않으므로 모순은 아니다. 비교하는 소스가 더 쌓이면 다시 판단한다.
+MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 모순은 아니다. 비교하는 소스가 더 쌓이면 다시 판단한다.
 
 ## 자율성과 권한
 
@@ -84,3 +87,4 @@ Peter Steinberger는 MCP보다 CLI를 선호한다 ([[2026-01-28-pragmatic-engin
 - [[wiki/sources/2026-01-26-ibm-technology-agents-vs-llms|AI Agents vs. LLMs (2026-01-26)]]
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
+- [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]

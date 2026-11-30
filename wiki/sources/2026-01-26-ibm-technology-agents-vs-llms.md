@@ -35,6 +35,7 @@ status: mature
 
 ## Connections
 
+- [[2026-01-31-ibm-technology-what-is-vibe-coding]] — 같은 채널의 vibe coding 설명, agent의 loop
 - [[openclaw]] — 이 영상이 말하는 자율성의 실제 사례
 - [[ai-agent]] — 정의와 LLM/agent 선택 기준
 - [[vibe-coding]] — snippet 생성과 테스트·배포의 구분

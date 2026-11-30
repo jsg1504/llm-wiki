@@ -3,7 +3,7 @@ title: Agentic Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding]
 tags: [agentic-engineering, coding-agent, workflow]
 status: draft
 ---
@@ -25,11 +25,15 @@ status: draft
 - **prompt를 검토한다.** PR의 코드보다 prompt를 더 많이 읽는다 ([1:47:55](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6475s)). PR은 다시 쓰다시피 한다 ([1:37:31](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5851s)).
 - **local gate를 쓴다.** lint, build, check, 전체 테스트를 local에서 통과하면 merge한다 ([1:39:09](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5949s)).
 
-## 사전 설계를 어디까지 하는가
+## 열린 쟁점: 사전 설계를 어디까지 하는가
 
-- **이 영상:** 여전히 계획하지만 비중이 줄었다. 시도하고 결과를 보는 비용이 낮아졌기 때문이다 ([1:11:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4301s)). 만들기 전에는 무엇을 원하는지 알기 어렵다고 본다 ([1:13:15](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4395s)).
+- **Peter Steinberger:** 여전히 계획하지만 비중이 줄었다. 시도하고 결과를 보는 비용이 낮아졌기 때문이다 ([1:11:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4301s)). 만들기 전에는 무엇을 원하는지 알기 어렵다고 본다 ([1:13:15](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4395s)).
 - **비판:** 몇 시간 spec을 쓰고 하루 동안 만들게 하는 방식을 waterfall에 빗대며 자신에게는 맞지 않는다고 한다 ([1:09:24](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4164s), [1:09:55](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4195s)).
 - **[[2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Google Cloud 영상]]:** 개발 전 설계 문서로 목표를 명확히 한다 ([9:12](https://www.youtube.com/watch?v=YXOipluh87g&t=552s)). [[context-engineering]] 참조. 서로 부정하는 주장은 아니며 **강조점이 다르다.**
+
+- **[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]:** agent가 따를 명확한 개요를 주고 원하는 결과를 하나씩 지워가는 spec-driven development를 권한다 ([4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s)).
+
+Peter Steinberger는 이런 방식이 누군가에게는 맞을 수도 있다고 하므로 ([1:09:24](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4164s)) IBM의 권고와 동시에 성립한다. 실제 결과를 비교한 소스가 더 쌓이면 다시 판단한다.
 
 ## 비용과 조건
 
@@ -46,6 +50,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 > 💭 Claude의 해석이며 영상의 주장이 아니다.
 
 - **읽지 않는 것과 검토하지 않는 것은 다르다.** 본인도 PR 검토에 시간을 많이 쓴다 ([1:06:22](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3982s)). 검토가 설계 판단과 실행 검증으로 옮겨갔다.
+- **검증 장치가 구분의 기준일 수 있다.** [[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]의 vibe coding도 코드를 다 읽지 않을 수 있다 ([1:59](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=119s)). 이 방식과의 차이는 읽는지보다 검증 장치가 있는지에 가까워 보인다. [[vibe-coding]] 참조.
 - **commit 수는 약한 근거다.** 하루 600 commit은 본인의 말이고 ([1:43:07](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6187s)), 측정된 품질 자료는 없다.
 - **숙련자 편향이 있다.** 제품과 팀을 오래 이끈 사람의 경험이다.
 
@@ -61,3 +66,4 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
+- [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]

@@ -3,7 +3,7 @@ title: Agent Evaluation
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding]
 tags: [agent-evaluation, testing, ci]
 status: draft
 ---
@@ -55,6 +55,8 @@ status: draft
 
 시연에서는 Gemini CLI가 시험 파일을 작성한다 ([12:41](https://www.youtube.com/watch?v=YXOipluh87g&t=761s)). 만든 쪽이 시험도 쓰면 같은 오해가 양쪽에 들어갈 수 있다. 영상은 이 한계를 다루지 않는다.
 
+[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 만든 agent와 **다른 agent**에게 바깥의 관점으로 코드를 보게 할 수 있다고 한다 ([5:48](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=348s)). 이는 코드 검토이며 시험 작성을 분리하라는 말은 아니다. 같은 모델이나 맥락을 쓰면 같은 실수를 놓칠 수 있어, 얼마나 독립적인지가 남은 질문이다.
+
 ## Related
 
 - [[closing-the-loop]] — 결과를 보고 스스로 고치는 반복
@@ -66,3 +68,4 @@ status: draft
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-26-ibm-technology-agents-vs-llms|AI Agents vs. LLMs (2026-01-26)]]
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
+- [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]

@@ -60,3 +60,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[ai-agent]], [[vibe-coding]], [[context-engineering]] (지난 ingest의 역링크 포함), [[agent-evaluation]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-26-ibm-technology-agents-vs-llms]] (Connections), [[index]], [[glossary]] (CLI), 2026_ai_agent_videos_monthly.md (3/232)
 - contradictions: 없음. CLI 대 MCP는 첫 영상이 둘을 비교하지 않으므로 열린 쟁점으로, CI 위치와 사전 설계는 차이로 기록.
 - notes: 자동 자막. 광고 속 주장은 제외. 조직 전망은 근거 데이터가 없어 source 페이지에만 기록. Peter Steinberger·Codex·Claude Code 독립 페이지는 보류.
+
+## [2026-11-30 23:36] ingest | What Is Vibe Coding? Building Software with Agentic AI
+- source: [[2026-01-31-ibm-technology-what-is-vibe-coding]]
+- created: 없음 (source 페이지만)
+- updated: [[vibe-coding]], [[agentic-engineering]], [[agent-evaluation]], [[closing-the-loop]], [[ai-agent]], [[openclaw]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-26-ibm-technology-agents-vs-llms]]·[[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]] (Connections), [[index]], [[glossary]] (TDD, spec-driven development), 2026_ai_agent_videos_monthly.md (4/232)
+- contradictions: 없음. 사전 설계(spec)는 동시에 성립하므로 [[agentic-engineering]]에 열린 쟁점으로 기록.
+- notes: 게시자 제공 자막에도 오인식이 있어 앞으로 manual 자막도 대조. "React framework"는 원문대로 두고 확인 필요로 표시. spec-driven-development 독립 페이지는 전용 영상(02-28)까지 보류.

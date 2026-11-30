@@ -3,7 +3,7 @@ title: Vibe Coding
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding]
 tags: [vibe-coding, coding-agent]
 status: draft
 ---
@@ -18,6 +18,18 @@ status: draft
 
 시연에서는 자연어 prompt로 `index.html`과 `styles.css`를 만들고 ([2:37](https://www.youtube.com/watch?v=YXOipluh87g&t=157s)), 저장소 생성과 commit ([5:56](https://www.youtube.com/watch?v=YXOipluh87g&t=356s)), issue 등록 ([6:15](https://www.youtube.com/watch?v=YXOipluh87g&t=375s))도 Gemini CLI에 맡긴다.
 
+[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 과정과 읽기에 초점을 둔다. LLM으로 코드를 만들고 변경을 승인·거절하며, 실행해 고치기를 되풀이한다. 이때 **생성된 코드를 다 읽지 않을 수 있다** ([1:59](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=119s)).
+
+## 맞는 일과 피할 일
+
+[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]의 구분이다. demo에는 빠르지만 운영에는 까다롭다 ([1:27](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=87s)).
+
+| 맞는 일 | 피하거나 조심할 것 |
+|---|---|
+| demo 앱 scaffolding ([2:34](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=154s)) | API key가 있는 작업 ([3:28](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=208s)) |
+| codebase에 대한 질문 ([3:05](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=185s)) | hallucination ([3:28](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=208s)) |
+| CLI, UI, script ([3:05](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=185s)) | 테스트·리뷰·CI·문서화를 건너뜀 ([3:28](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=208s)) |
+
 ## Key Points
 
 - **한 번에 되지 않는다.** 원하는 명령을 얻기까지 여러 번 prompt해야 할 수 있다 ([10:18](https://www.youtube.com/watch?v=YXOipluh87g&t=618s)).
@@ -29,6 +41,8 @@ status: draft
 Peter Steinberger는 vibe coding이라는 말을 좋아하지 않으며 자신의 방식을 [[agentic-engineering]]이라 부른다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]], [54:08](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3248s), [54:41](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3281s)). 사람들이 vibe coding을 하면서 PR의 전반적인 코드 품질이 많이 떨어졌고, 전체 설계를 이해하지 못하면 agent를 이끌기 어렵다고 본다 ([1:37:31](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5851s)).
 
 [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Google Cloud 영상]]은 vibe coding을 익힐 기술로 소개하므로 ([0:30](https://www.youtube.com/watch?v=YXOipluh87g&t=30s)), 같은 말의 **쓰임이 다르다.**
+
+> 💭 Claude의 해석: IBM vibe coding 영상은 다 읽지 않을 수 있는 방식이라 정의하면서 이해하고 검토하라고 권한다 ([1:59](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=119s), [5:13](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=313s)). 권고를 모두 따르면 agentic engineering과의 경계가 흐려진다. 둘 다 코드를 다 읽지 않을 수 있으므로, **읽는지보다 검증 장치가 있는지**가 더 나은 구분일 수 있다.
 
 ## 어디까지 LLM으로 충분한가
 
@@ -45,8 +59,23 @@ Peter Steinberger는 vibe coding이라는 말을 좋아하지 않으며 자신�
 | 코드 확인 | 추가된 도구가 제대로 들어갔는지 봄 | [11:21](https://www.youtube.com/watch?v=YXOipluh87g&t=681s) |
 | [[agent-evaluation]] | 결과를 시험함 | [11:37](https://www.youtube.com/watch?v=YXOipluh87g&t=697s) |
 
+## IBM이 권하는 단계별 안전장치
+
+| 단계 | 장치 | 근거 |
+|---|---|---|
+| 설계 | test-driven development, spec-driven development | [4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s) |
+| 구현 | 최신 문서·자동 테스트를 위한 도구, MCP, Git | [4:32](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=272s) |
+| 검토 | 코드 이해, lint, type check, 취약점·secret 검사 | [5:13](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=313s) |
+| push 과정 | 만든 agent와 다른 agent의 검토 | [5:48](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=348s) |
+
+버전 관리는 두 영상이 모두 권한다. Google Cloud 영상도 되돌리기 위해 붙인다 (위 표).
+
+> 💭 Claude의 해석: 영상은 TDD를 "deterministic"한 방법이라 하지만 ([4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s)), 결정적인 것은 테스트의 판정이지 코드 생성이 아니다. 테스트에 없는 요구사항은 보장하지 않는다.
+
 ## Related
 
+- [[openclaw]] — API key가 있는 환경에서 agent가 key를 찾아 쓴 사례
+- [[closing-the-loop]] — 테스트와 실행 결과로 스스로 고치게 하는 원칙
 - [[agentic-engineering]] — 구조를 설계하고 검증 loop를 두는 방식
 - [[ai-agent]] — LLM으로 충분한 작업과 agent가 필요한 작업의 구분
 - [[context-engineering]] — vibe coding의 이탈을 줄이는 사전 지침
@@ -56,3 +85,4 @@ Peter Steinberger는 vibe coding이라는 말을 좋아하지 않으며 자신�
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-26-ibm-technology-agents-vs-llms|AI Agents vs. LLMs (2026-01-26)]]
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
+- [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]

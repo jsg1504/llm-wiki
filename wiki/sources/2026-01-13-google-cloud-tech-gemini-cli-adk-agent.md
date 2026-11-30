@@ -37,6 +37,7 @@ status: mature
 
 ## Connections
 
+- [[2026-01-31-ibm-technology-what-is-vibe-coding]] — 버전 관리를 함께 권하는 vibe coding 설명
 - [[agentic-engineering]] — 사전 설계에 대한 강조점의 비교
 - [[closing-the-loop]] — 판정(평가)과 반복 수정의 비교
 - [[ai-agent]] — 자체 MCP 서버의 도구를 쓰는 agent의 예
