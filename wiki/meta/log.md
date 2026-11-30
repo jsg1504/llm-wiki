@@ -46,3 +46,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[index]], [[glossary]] (MCP, ADK, Gemini CLI), 2026_ai_agent_videos_monthly.md (1/232)
 - contradictions: 없음 (첫 소스)
 - notes: 과거→현재 순서의 첫 영상. MCP·Gemini CLI·ADK의 독립 페이지와 topic은 근거가 쌓일 때까지 보류. Claude의 해석은 concept 본문에서 영상의 주장과 분리해 표시.
+
+## [2026-11-30 23:30] ingest | AI Agents vs. LLMs: Choosing the Right Tool for AI Tasks
+- source: [[2026-01-26-ibm-technology-agents-vs-llms]]
+- created: [[ai-agent]]
+- updated: [[vibe-coding]], [[agent-evaluation]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]] (Connections), [[index]], [[glossary]] (LLM), 2026_ai_agent_videos_monthly.md (2/232)
+- contradictions: 없음 (첫 영상의 agent 제작 안내와 이 영상의 필요 여부 질문은 서로 다른 질문)
+- notes: Claude의 비판 3개(중간 선택지 부재, 비용·위험 누락, 비유의 불일치)를 해석으로 표시해 남김. workflow 독립 페이지는 다루는 소스가 나올 때까지 보류.

@@ -37,6 +37,7 @@ status: mature
 
 ## Connections
 
+- [[ai-agent]] — 자체 MCP 서버의 도구를 쓰는 agent의 예
 - [[vibe-coding]] — 정의, 시연, 되돌릴 장치
 - [[context-engineering]] — 세 수준의 지침
 - [[agent-evaluation]] — 도구 선택 검사와 CI

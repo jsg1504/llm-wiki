@@ -22,9 +22,10 @@ status: mature
 
 ## 💡 Concepts (개념·패턴·알고리즘)
 
-- [[agent-evaluation]] — agent의 응답과 도구 사용을 채점하고 CI 관문으로 쓰는 일 (소스 1개, 마지막 업데이트 2026-11-30)
+- [[agent-evaluation]] — agent의 응답과 도구 사용을 채점하고 CI 관문으로 쓰는 일 (소스 2개, 마지막 업데이트 2026-11-30)
+- [[ai-agent]] — LLM에 계획·도구·자율성을 더한 시스템의 정의와 LLM/agent 선택 기준 (소스 2개, 마지막 업데이트 2026-11-30)
 - [[context-engineering]] — LLM에 여러 수준의 지침을 주어 출력을 최적화하는 일 (소스 1개, 마지막 업데이트 2026-11-30)
-- [[vibe-coding]] — 자연어 의도를 동작하는 앱으로 바꾸는 개발 방식과 안전장치 (소스 1개, 마지막 업데이트 2026-11-30)
+- [[vibe-coding]] — 자연어 의도를 동작하는 앱으로 바꾸는 개발 방식과 안전장치 (소스 2개, 마지막 업데이트 2026-11-30)
 
 ---
 
@@ -37,6 +38,7 @@ status: mature
 ## 📄 Sources (원본 소스 1:1 요약)
 
 - [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]] — Gemini CLI·ADK로 agent를 만들고 평가·배포하는 lab 안내 (Google Cloud Tech, 2026-01-13, 마지막 업데이트 2026-11-30)
+- [[2026-01-26-ibm-technology-agents-vs-llms]] — LLM과 agent의 차이와 선택 기준 (IBM Technology, 2026-01-26, 마지막 업데이트 2026-11-30)
 
 ---
 

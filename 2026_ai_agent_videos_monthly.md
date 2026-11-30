@@ -274,5 +274,5 @@
 
 - [ ] **2026-01-31** · IBM Technology — [What Is Vibe Coding? Building Software with Agentic AI](https://www.youtube.com/watch?v=Y68FF_nUSWE) (`Vibe coding, Coding agent`)
 - [ ] **2026-01-28** · The Pragmatic Engineer — [The creator of OpenClaw: "I ship code I don't read"](https://www.youtube.com/watch?v=8lF7HmQ_RgY) (`AI agent, Vibe coding`)
-- [ ] **2026-01-26** · IBM Technology — [AI Agents vs. LLMs: Choosing the Right Tool for AI Tasks](https://www.youtube.com/watch?v=I9z-nrk9cw0) (`AI agent`)
+- [x] **2026-01-26** · IBM Technology — [AI Agents vs. LLMs: Choosing the Right Tool for AI Tasks](https://www.youtube.com/watch?v=I9z-nrk9cw0) (`AI agent`)
 - [x] **2026-01-13** · Google Cloud Tech — [Build an AI agent with Gemini CLI and Agent Development Kit](https://www.youtube.com/watch?v=YXOipluh87g) (`AI agent, Coding agent, Vibe coding`)

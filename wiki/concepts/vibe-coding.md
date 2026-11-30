@@ -3,7 +3,7 @@ title: Vibe Coding
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms]
 tags: [vibe-coding, coding-agent]
 status: draft
 ---
@@ -24,7 +24,13 @@ status: draft
 - **범위를 넘을 수 있다.** LLM이 파일 하나 대신 세 개를 고칠 수 있어 guardrail이 필요하다 ([8:40](https://www.youtube.com/watch?v=YXOipluh87g&t=520s)).
 - **자동 승인은 환경을 가린다.** 확인 없이 실행하는 `yolo` flag는 lab·비운영 환경에 적합하고, 그 밖에서는 주의해야 한다 ([2:06](https://www.youtube.com/watch?v=YXOipluh87g&t=126s)).
 
-## 영상이 붙이는 안전장치
+## 어디까지 LLM으로 충분한가
+
+[[2026-01-26-ibm-technology-agents-vs-llms|IBM 영상]]은 특정 작업 하나를 하는 snippet 생성에는 LLM을 ([3:52](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=232s), [4:25](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=265s)), 디버깅·테스트·GitHub 배포에는 [[ai-agent]]를 권한다 ([4:25](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=265s)).
+
+> 💭 Claude의 해석: 이 영상은 vibe coding을 언급하지 않는다. 다만 vibe coding의 범위를 코드 생성에서 배포까지 넓힐 때 agent가 필요해지는 지점으로 읽을 수 있다.
+
+## Google Cloud 영상이 붙이는 안전장치
 
 | 장치 | 역할 | 근거 |
 |---|---|---|
@@ -35,8 +41,10 @@ status: draft
 
 ## Related
 
+- [[ai-agent]] — LLM으로 충분한 작업과 agent가 필요한 작업의 구분
 - [[context-engineering]] — vibe coding의 이탈을 줄이는 사전 지침
 - [[agent-evaluation]] — 만든 agent를 배포 전에 검사하는 방법
 
 ## Sources
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
+- [[wiki/sources/2026-01-26-ibm-technology-agents-vs-llms|AI Agents vs. LLMs (2026-01-26)]]
