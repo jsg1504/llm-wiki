@@ -44,6 +44,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Connections
 
+- [[2026-02-02-y-combinator-cursor-for-product-managers]] — 원하는 것을 언제 알 수 있는지에 대한 다른 강조점
 - [[2026-01-31-ibm-technology-what-is-vibe-coding]] — spec과 코드 검토에 대한 다른 강조점
 - [[closing-the-loop]] — 자기 검증 loop
 - [[agentic-engineering]] — 작업 방식과 그 한계

@@ -3,7 +3,7 @@ title: Agentic Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers]
 tags: [agentic-engineering, coding-agent, workflow]
 status: draft
 ---
@@ -34,6 +34,12 @@ status: draft
 - **[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]:** agent가 따를 명확한 개요를 주고 원하는 결과를 하나씩 지워가는 spec-driven development를 권한다 ([4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s)).
 
 Peter Steinberger는 이런 방식이 누군가에게는 맞을 수도 있다고 하므로 ([1:09:24](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4164s)) IBM의 권고와 동시에 성립한다. 실제 결과를 비교한 소스가 더 쌓이면 다시 판단한다.
+
+## 앞 단계: 무엇을 만들지 정하는 일
+
+[[2026-02-02-y-combinator-cursor-for-product-managers|YC의 product management 제안 영상]]은 무엇을 만들지 알아내는 일을 제품 개발에서 가장 중요한 부분으로 본다 ([0:00](https://www.youtube.com/watch?v=iLP0YyNwpTc&t=0s)). PRD, Figma mock, Jira ticket은 사람 engineer에게 의도를 전하려고 만든 것인데 ([0:30](https://www.youtube.com/watch?v=iLP0YyNwpTc&t=30s)), agent가 구현의 첫 시도를 맡는 일이 늘수록 정의하고 전달하는 방식이 바뀌어야 한다고 주장한다 ([1:02](https://www.youtube.com/watch?v=iLP0YyNwpTc&t=62s)). 창업자를 찾는 제안이며 사례나 측정값은 없다.
+
+> 💭 Claude의 해석: 이 영상은 **무엇을 왜 만들지**를, 위 쟁점은 **구현 전에 얼마나 설계할지**를 묻는다. 만들기 전에는 원하는 것을 알기 어렵다는 Peter Steinberger의 말과는 강조점이 다르다. 프로토타입도 무엇을 만들지 알아내는 수단일 수 있어 함께 성립한다.
 
 ## 비용과 조건
 
@@ -67,3 +73,4 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
+- [[wiki/sources/2026-02-02-y-combinator-cursor-for-product-managers|Cursor for Product Managers (2026-02-02)]]

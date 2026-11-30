@@ -67,3 +67,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[vibe-coding]], [[agentic-engineering]], [[agent-evaluation]], [[closing-the-loop]], [[ai-agent]], [[openclaw]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-26-ibm-technology-agents-vs-llms]]·[[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]] (Connections), [[index]], [[glossary]] (TDD, spec-driven development), 2026_ai_agent_videos_monthly.md (4/232)
 - contradictions: 없음. 사전 설계(spec)는 동시에 성립하므로 [[agentic-engineering]]에 열린 쟁점으로 기록.
 - notes: 게시자 제공 자막에도 오인식이 있어 앞으로 manual 자막도 대조. "React framework"는 원문대로 두고 확인 필요로 표시. spec-driven-development 독립 페이지는 전용 영상(02-28)까지 보류.
+
+## [2026-11-30 23:41] ingest | Cursor for Product Managers
+- source: [[2026-02-02-y-combinator-cursor-for-product-managers]]
+- created: 없음 (source 페이지만)
+- updated: [[agentic-engineering]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]] (Connections), [[index]], [[glossary]] (PRD, product discovery), 2026_ai_agent_videos_monthly.md (5/232)
+- contradictions: 없음. 사전 설계 쟁점과 층위가 달라 앞 단계로 기록.
+- notes: 자동 자막. "Cloud Code"는 원문대로 두고 확인 필요로 표시. YC가 창업자를 찾는 제안이며 사례나 측정값은 없음. product discovery·Cursor·Y Combinator 독립 페이지는 보류.
