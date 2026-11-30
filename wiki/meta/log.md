@@ -31,3 +31,7 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 ## [2026-11-30 23:10] manual | agentic의 도구 변경을 pure로 이식
 - touched: [[contradictions]], [[index]], [[log]], CLAUDE.md, .claude/hooks/session-start.sh, .claude/hooks/validate-frontmatter.sh, .claude/commands/wiki-status.md
 - notes: agentic 1ab4fd1(모순 집계를 contradictions.md 기준으로), 435fee7(frontmatter 검사를 wiki/로 한정), 425d531 중 CLAUDE.md §1.3 frontmatter 예외만 가져옴. contradictions는 빈 템플릿으로 생성. 콘텐츠는 가져오지 않음.
+
+## [2026-11-30 23:16] manual | 커밋 범위 규칙을 git hook으로 강제
+- touched: [[log]], CLAUDE.md (§9·§10), README.md, .githooks/{pre-commit,pre-merge-commit,pre-push}, scripts/check-commit-scope.sh, scripts/bootstrap.sh
+- notes: 기능·콘텐츠 혼합 커밋, pure의 콘텐츠, agentic으로의 pure merge를 거부. log.md 기록은 기능 커밋 다음의 별도 커밋으로 변경.
