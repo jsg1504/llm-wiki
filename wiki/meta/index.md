@@ -2,7 +2,7 @@
 title: Wiki Index
 type: meta
 created: 2026-04-28
-updated: 2026-11-25
+updated: 2026-11-30
 status: mature
 ---
 
@@ -48,6 +48,7 @@ status: mature
 
 - [[log]] — 시간순 활동 기록
 - [[glossary]] — 이 위키 안에서 자주 쓰는 용어 정의
+- [[contradictions]] — 기록된 모순의 위치와 상태
 - [[index]] — (이 페이지)
 
 ---

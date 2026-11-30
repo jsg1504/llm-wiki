@@ -27,3 +27,7 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - touched: [[index]], [[glossary]], [[log]]
 - notes: agentic(2b67522)에서 분기. raw/ 소스와 wiki/ 콘텐츠 페이지·lint 리포트를 모두 제거하고, index·glossary는 bootstrap 템플릿으로 복원(index 사용 팁에 /query 추가). 도구(.claude/, CLAUDE.md, README, scripts, Obsidian 설정)는 agentic 최신 상태 유지. 이전 로그와 콘텐츠는 agentic 브랜치 이력에 보존됨.
 - next: 첫 source를 raw/에 두고 /ingest로 시작.
+
+## [2026-11-30 23:10] manual | agentic의 도구 변경을 pure로 이식
+- touched: [[contradictions]], [[index]], [[log]], CLAUDE.md, .claude/hooks/session-start.sh, .claude/hooks/validate-frontmatter.sh, .claude/commands/wiki-status.md
+- notes: agentic 1ab4fd1(모순 집계를 contradictions.md 기준으로), 435fee7(frontmatter 검사를 wiki/로 한정), 425d531 중 CLAUDE.md §1.3 frontmatter 예외만 가져옴. contradictions는 빈 템플릿으로 생성. 콘텐츠는 가져오지 않음.
