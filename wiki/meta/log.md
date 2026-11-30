@@ -88,3 +88,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[openclaw]], [[ai-agent]], [[agentic-engineering]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]] (Connections), [[index]], [[glossary]] (soul.md, worktree), 2026_ai_agent_videos_monthly.md (7/232)
 - contradictions: 등록 없음. 음성 답변의 시간이 01-28과 어긋나지만 어림한 회상으로 보여 source 페이지와 [[peter-steinberger]]에 기록.
 - notes: 자동 자막. 01-28과 같은 사람의 말이므로 독립된 확인으로 세지 않음. 광고는 제외. Codex·Claude Code·MCP·multi-agent 독립 페이지는 보류. 초반 경력은 08-10 영상에서 보강.
+
+## [2026-11-30 23:51] ingest | Securing AI Agents with Zero Trust
+- source: [[2026-02-10-ibm-technology-securing-agents-zero-trust]]
+- created: [[agent-security]]
+- updated: [[openclaw]], [[ai-agent]], [[vibe-coding]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-01-31-ibm-technology-what-is-vibe-coding]]·[[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]] (Connections), [[index]], [[glossary]] (NHI, prompt injection, zero trust), 2026_ai_agent_videos_monthly.md (8/232)
+- contradictions: 없음. OpenClaw의 공개 Discord 연결은 권고와 어긋나는 행동이지 반대 주장이 아님.
+- notes: 게시자 제공 자막. 위협과 방어의 짝은 위키에서 정리한 것이며 OpenClaw 대입은 해석으로 표시. zero trust·NHI·prompt injection·sandbox 독립 페이지는 이후 IBM 보안 영상까지 보류.

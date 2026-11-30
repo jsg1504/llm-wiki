@@ -3,7 +3,7 @@ title: Vibe Coding
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-26-ibm-technology-agents-vs-llms, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-10-ibm-technology-securing-agents-zero-trust]
 tags: [vibe-coding, coding-agent]
 status: draft
 ---
@@ -74,12 +74,15 @@ Peter Steinberger는 vibe coding이라는 말을 좋아하지 않으며 자신�
 | 검토 | 코드 이해, lint, type check, 취약점·secret 검사 | [5:13](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=313s) |
 | push 과정 | 만든 agent와 다른 agent의 검토 | [5:48](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=348s) |
 
-버전 관리는 두 영상이 모두 권한다. Google Cloud 영상도 되돌리기 위해 붙인다 (위 표).
+[[2026-02-10-ibm-technology-securing-agents-zero-trust|IBM zero trust 영상]]도 password와 API key를 코드에 넣지 말라고 하며, 대신 vault에 두라고 한다 ([8:59](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=539s)). vibe coding을 다루는 영상은 아니다. [[agent-security]] 참조.
+
+버전 관리는 Google Cloud 영상과 IBM vibe coding 영상이 모두 권한다. Google Cloud 영상도 되돌리기 위해 붙인다 (위 표).
 
 > 💭 Claude의 해석: 영상은 TDD를 "deterministic"한 방법이라 하지만 ([4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s)), 결정적인 것은 테스트의 판정이지 코드 생성이 아니다. 테스트에 없는 요구사항은 보장하지 않는다.
 
 ## Related
 
+- [[agent-security]] — API key와 자격 증명의 관리
 - [[software-engineering]] — 오래갈 소프트웨어에 필요한 기본기
 - [[openclaw]] — API key가 있는 환경에서 agent가 key를 찾아 쓴 사례
 - [[closing-the-loop]] — 테스트와 실행 결과로 스스로 고치게 하는 원칙
@@ -94,3 +97,4 @@ Peter Steinberger는 vibe coding이라는 말을 좋아하지 않으며 자신�
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]
+- [[wiki/sources/2026-02-10-ibm-technology-securing-agents-zero-trust|Securing AI Agents with Zero Trust (2026-02-10)]]

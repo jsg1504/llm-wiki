@@ -3,7 +3,7 @@ title: AI Agent
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps]
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -69,6 +69,8 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 제작자는 이 일을 다시 말하며, 코딩 능력이 현실의 문제에도 적용되는 창의적 문제 해결 능력이라고 본다 ([[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]], [9:14](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=554s), [9:44](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=584s)). 공개 채널에서 주인의 말만 듣게 한 방식과 그 한계는 [[openclaw]] 참조.
 
+[[2026-02-10-ibm-technology-securing-agents-zero-trust|IBM zero trust 영상]]은 agent의 새 능력마다 공격 표면이 늘어난다고 보고 ([0:00](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=0s)), agent마다 고유한 자격 증명과 필요할 때만 주는 권한을 권한다 ([8:26](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=506s)). 위협과 방어는 [[agent-security]] 참조.
+
 ## 여러 agent를 다룰 때
 
 [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|Grady Booch 인터뷰]]는 여러 agent의 문제가 이미 다뤄진 적이 있으므로 시스템 이론을 보라고 한다. Minsky의 Society of Mind를 여러 agent를 시스템으로 설계하는 길잡이로 든다 ([1:11:47](https://www.youtube.com/watch?v=OfMAtaocvJw&t=4307s)). 구체적인 설계 방법은 설명하지 않는다. [[software-engineering]] 참조.
@@ -83,6 +85,7 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 ## Related
 
+- [[agent-security]] — 늘어난 능력의 위협과 통제
 - [[peter-steinberger]] — CLI를 선호하는 쪽
 - [[software-engineering]] — 자동화의 범위와 시스템 역량
 - [[openclaw]] — 자율성의 힘과 권한 위험을 보여주는 사례
@@ -99,3 +102,4 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
+- [[wiki/sources/2026-02-10-ibm-technology-securing-agents-zero-trust|Securing AI Agents with Zero Trust (2026-02-10)]]

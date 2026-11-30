@@ -35,12 +35,15 @@ status: draft
 - **levels of abstraction (추상화 수준)** — 영상에서는 기계어에서 assembly, 고급 언어, 라이브러리로 올라온 단계를 가리키며 AI 도구도 같은 변화로 본다 ([[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]], [54:32](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3272s)). [[software-engineering]] 참조.
 - **LLM (Large Language Model)** — 질문 답변, 글 생성, 요약, 번역을 한 번에 처리하는 모델 ([[2026-01-26-ibm-technology-agents-vs-llms]], [1:07](https://www.youtube.com/watch?v=I9z-nrk9cw0&t=67s)). agent와의 구분은 [[ai-agent]] 참조.
 - **MCP (Model Context Protocol)** — MCP 서버를 통해 agent가 외부 도구·서비스와 상호작용하게 한다 ([[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]], [4:21](https://www.youtube.com/watch?v=YXOipluh87g&t=261s)).
+- **NHI (non-human identity)** — agent 같은 소프트웨어가 쓰는 신원. agent 하나가 여러 개를 쓸 수 있다 ([[2026-02-10-ibm-technology-securing-agents-zero-trust]], [4:39](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=279s)). [[agent-security]] 참조.
 - **PRD (product requirements document)** — 영상에서는 Figma mock, Jira ticket과 함께 사람 engineer에게 의도를 전하는 산출물로 든다 ([[2026-02-02-y-combinator-cursor-for-product-managers]], [0:30](https://www.youtube.com/watch?v=iLP0YyNwpTc&t=30s)). [[agentic-engineering]] 참조.
 - **product discovery** — 영상은 따로 정의하지 않는다. 사용자와의 대화, 시장 이해, 피드백 종합으로 무엇을 만들지 정하는 과정을 설명하며 이 말을 쓴다 ([[2026-02-02-y-combinator-cursor-for-product-managers]], [0:00](https://www.youtube.com/watch?v=iLP0YyNwpTc&t=0s), [0:30](https://www.youtube.com/watch?v=iLP0YyNwpTc&t=30s)). [[agentic-engineering]] 참조.
+- **prompt injection** — 영상은 direct prompt injection을, prompt를 보내 시스템의 context를 깨고 하지 말아야 할 일을 하게 하는 공격으로 설명한다 ([[2026-02-10-ibm-technology-securing-agents-zero-trust]], [6:37](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=397s), [7:07](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=427s)). [[agent-security]] 참조.
 - **`soul.md`** — OpenClaw에서 핵심 가치를 담는 파일. 제작자는 모델의 반응을 자연스럽게 하는 데 가치가 있다고 본다 ([[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]], [17:56](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1076s), [18:20](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1100s)). [[openclaw]] 참조.
 - **spec-driven development** — coding agent가 따를 명확한 개요를 주고 원하는 결과를 하나씩 확인하는 방식 ([[2026-01-31-ibm-technology-what-is-vibe-coding]], [4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s)). 쟁점은 [[agentic-engineering]] 참조.
 - **TDD (test-driven development)** — 구현 전에 테스트를 먼저 쓰는 방식. 영상은 테스트를 생성하게 하는 것도 포함한다 ([[2026-01-31-ibm-technology-what-is-vibe-coding]], [4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s)). [[closing-the-loop]] 참조.
 - **worktree** — 영상은 따로 정의하지 않는다. 병렬 작업에 이를 쓰지 않고 저장소 사본을 여러 개 두는 방식만 말한다 ([[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]], [18:20](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1100s), [19:54](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1194s)). [[agentic-engineering]] 참조.
+- **zero trust** — 검증한 뒤 신뢰하고, 최소 권한을 필요할 때만 주며, 곳곳에서 통제하고, 침해를 가정하는 보안 원칙 ([[2026-02-10-ibm-technology-securing-agents-zero-trust]], [1:06](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=66s), [1:41](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=101s), [2:12](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=132s)). [[agent-security]] 참조.
 
 ---
 

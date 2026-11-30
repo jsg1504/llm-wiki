@@ -23,18 +23,19 @@ status: mature
 ## 💡 Concepts (개념·패턴·알고리즘)
 
 - [[agent-evaluation]] — agent의 응답과 도구 사용을 채점하고 CI 관문으로 쓰는 일 (소스 4개, 마지막 업데이트 2026-11-30)
+- [[agent-security]] — agent의 신원·권한·도구·행동을 통제하는 원칙과 방어 (소스 4개, 마지막 업데이트 2026-11-30)
 - [[agentic-engineering]] — 사람이 구조를 설계하고 agent가 구현·검증하는 개발 방식 (소스 6개, 마지막 업데이트 2026-11-30)
-- [[ai-agent]] — LLM에 계획·도구·자율성을 더한 시스템의 정의와 LLM/agent 선택 기준 (소스 6개, 마지막 업데이트 2026-11-30)
+- [[ai-agent]] — LLM에 계획·도구·자율성을 더한 시스템의 정의와 LLM/agent 선택 기준 (소스 7개, 마지막 업데이트 2026-11-30)
 - [[closing-the-loop]] — agent가 자기 작업을 검증하고 스스로 고치게 하는 일 (소스 3개, 마지막 업데이트 2026-11-30)
 - [[context-engineering]] — LLM에 여러 수준의 지침을 주어 출력을 최적화하는 일 (소스 2개, 마지막 업데이트 2026-11-30)
 - [[software-engineering]] — 여러 힘의 균형을 잡는 일, 추상화의 역사와 자동화 범위 논쟁 (소스 3개, 마지막 업데이트 2026-11-30)
-- [[vibe-coding]] — 자연어 의도를 동작하는 앱으로 바꾸는 개발 방식과 안전장치 (소스 5개, 마지막 업데이트 2026-11-30)
+- [[vibe-coding]] — 자연어 의도를 동작하는 앱으로 바꾸는 개발 방식과 안전장치 (소스 6개, 마지막 업데이트 2026-11-30)
 
 ---
 
 ## 👤 Entities (사람·조직·제품·도구·모델)
 
-- [[openclaw]] — Peter Steinberger의 개인 비서 agent, 자율성과 권한 위험의 사례 (소스 3개, 마지막 업데이트 2026-11-30)
+- [[openclaw]] — Peter Steinberger의 개인 비서 agent, 자율성과 권한 위험의 사례 (소스 4개, 마지막 업데이트 2026-11-30)
 - [[peter-steinberger]] — OpenClaw 제작자, 두 인터뷰에서 반복한 입장과 달라진 설명 (소스 2개, 마지막 업데이트 2026-11-30)
 
 ---
@@ -48,6 +49,7 @@ status: mature
 - [[2026-02-02-y-combinator-cursor-for-product-managers]] — 무엇을 만들지 정하는 일을 돕는 AI-native 시스템 제안 (Y Combinator, 2026-02-02, 마지막 업데이트 2026-11-30)
 - [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]] — 추상화의 역사로 본 AI와 software engineering, Grady Booch 인터뷰 (The Pragmatic Engineer, 2026-02-04, 마지막 업데이트 2026-11-30)
 - [[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]] — local 실행, 앱의 미래, 기억의 소유를 말하는 OpenClaw 제작자 인터뷰 (Y Combinator, 2026-02-07, 마지막 업데이트 2026-11-30)
+- [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — zero trust로 본 agent의 위협과 방어 (IBM Technology, 2026-02-10, 마지막 업데이트 2026-11-30)
 
 ---
 

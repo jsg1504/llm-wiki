@@ -44,6 +44,8 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Connections
 
+- [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — API key 일화와 공개 Discord에 대입할 원칙
+- [[agent-security]] — API key 일화
 - [[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]] — 같은 사람의 후속 인터뷰와 대조
 - [[peter-steinberger]] — 게스트
 - [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]] — 줄 단위보다 시스템을 보는 관점

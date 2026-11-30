@@ -49,6 +49,8 @@ status: mature
 
 ## Connections
 
+- [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — 주인 구분과 다른 최소 권한
+- [[agent-security]] — 주인의 말만 듣게 하기
 - [[peter-steinberger]] — 두 인터뷰에서 반복하는 입장
 - [[openclaw]] — local 실행, 기억의 소유, 주인 구분
 - [[ai-agent]] — CLI 대 MCP, 자율성과 권한

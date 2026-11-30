@@ -5,7 +5,7 @@ subtype: product
 aliases: [clawdbot, moltbot]
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust]
 tags: [openclaw, ai-agent, personal-assistant, security]
 status: draft
 ---
@@ -64,8 +64,13 @@ status: draft
 
 > 💭 Claude의 해석: 누구의 명령을 들을지 정해도 agent가 **할 수 있는 일**은 줄지 않는다. user ID 검사가 코드로 강제됐는지, prompt의 지시뿐인지는 이 발언만으로 알 수 없다. 시도의 규모와 시험 방법이 나오지 않으므로 뚫리지 않았다는 말은 약한 증거다.
 
+### 자격 증명과 최소 권한
+
+[[2026-02-10-ibm-technology-securing-agents-zero-trust|IBM zero trust 영상]]은 OpenClaw를 다루지 않지만, agent의 권한을 필요할 때만 주고 ([8:26](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=506s)) API key를 코드 대신 vault에 두라고 한다 ([8:59](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=539s)). 이미 침해됐다고 가정하고 설계하라는 원칙도 든다 ([2:12](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=132s)). 위 사례에 대입한 해석은 [[agent-security]] 참조.
+
 ## Related
 
+- [[agent-security]] — 자격 증명과 접근 범위의 통제
 - [[peter-steinberger]] — 제작자
 - [[vibe-coding]] — API key가 있는 작업을 피하라는 권고
 - [[ai-agent]] — 자율성과 도구 사용
@@ -77,3 +82,4 @@ status: draft
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
+- [[wiki/sources/2026-02-10-ibm-technology-securing-agents-zero-trust|Securing AI Agents with Zero Trust (2026-02-10)]]

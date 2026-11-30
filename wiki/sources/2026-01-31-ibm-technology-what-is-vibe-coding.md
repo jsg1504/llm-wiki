@@ -33,6 +33,8 @@ status: mature
 
 ## Connections
 
+- [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — secret 관리와 검사
+- [[agent-security]] — hardcode된 secret 검사
 - [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]] — demo와 운영의 구분에 가까운 수명의 구분
 - [[vibe-coding]] — 정의, 맞는 일과 피할 일, 단계별 안전장치
 - [[agentic-engineering]] — 구분의 기준, spec 쟁점
