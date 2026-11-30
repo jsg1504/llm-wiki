@@ -123,3 +123,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[agentic-engineering]], [[closing-the-loop]], [[agent-evaluation]], [[software-engineering]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-02-02-y-combinator-cursor-for-product-managers]]·[[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]]·[[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] (Connections), [[index]], [[glossary]] (Codex), 2026_ai_agent_videos_monthly.md (12/232)
 - contradictions: 등록 없음. 코드 읽기와 역할, 변화의 속도는 시점과 대상이 달라 동시에 성립.
 - notes: 자동 자막. 화자가 분명하지 않은 발언은 발표자로 표기. OpenAI와 정리한 Claude의 이해관계를 명시. 측정되지 않은 수치는 쓰지 않음. Codex 독립 페이지는 09-09 전용 영상까지 보류.
+
+## [2026-12-01 00:05] ingest | Google Cloud Live: Getting started with Antigravity
+- source: [[2026-02-24-google-cloud-tech-live-getting-started-antigravity]]
+- created: [[antigravity]]
+- updated: [[agentic-engineering]], [[closing-the-loop]], [[agent-security]], [[ai-agent]], [[software-engineering]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-02-17-y-combinator-inside-claude-code-boris-cherny]]·[[2026-02-19-ibm-technology-architect-secure-agents]]·[[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]] (Connections), [[index]], [[glossary]] (Antigravity, artifact), 2026_ai_agent_videos_monthly.md (13/232)
+- contradictions: 등록 없음. browser loop의 평가는 강조점의 차이로, 파일 접근의 설명은 확인할 점으로 기록.
+- notes: 게시자 제공 자막이지만 화자 이름이 몇 곳에서 뒤바뀐 것으로 보여 제작진으로 표기. Google과 정리한 Claude의 이해관계를 명시. Computer Use·Gemini·Agent Manager·sandbox 독립 페이지는 보류.

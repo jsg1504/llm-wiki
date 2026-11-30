@@ -3,7 +3,7 @@ title: AI Agent
 type: concept
 created: 2026-11-30
 updated: 2026-12-01
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents, 2026-02-21-y-combinator-agent-economy]
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents, 2026-02-21-y-combinator-agent-economy, 2026-02-24-google-cloud-tech-live-getting-started-antigravity]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -90,6 +90,8 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 [[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]는 새 context window를 가진 agent들이 서로의 내용에 오염되지 않아 더 많은 능력을 낸다고 본다 ([21:51](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1311s)). 알맞게 배치하고 소통하게 하면 더 큰 것을 만든다고 한다 ([22:22](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1342s)). subagent는 재귀적으로 실행한 Claude Code이며 주 agent가 prompt한다 ([23:25](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1405s)). 성공 사례로 plugins 기능을 들지만 비용과 실패율은 말하지 않는다 ([22:22](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1342s)).
 
+[[2026-02-24-google-cloud-tech-live-getting-started-antigravity|Antigravity 제작진 방송]]에서는 주 agent가 browser 작업을 subagent에 목표로 맡기고 ([25:29](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1529s)), subagent는 Computer Use라는 **특화 모델**로 화면을 보고 조작해 ([26:01](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1561s)) 주 모델에 보고한다 ([26:31](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1591s)).
+
 ## 해석: LLM과 agent 사이
 
 > 💭 Claude의 해석이며 영상의 주장이 아니다.
@@ -100,6 +102,7 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 ## Related
 
+- [[antigravity]] — 특화 모델을 쓰는 subagent
 - [[claude-code]] — subagent를 쓰는 coding agent
 - [[agent-security]] — 늘어난 능력의 위협과 통제
 - [[peter-steinberger]] — CLI를 선호하는 쪽
@@ -122,3 +125,4 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
 - [[wiki/sources/2026-02-19-ibm-technology-architect-secure-agents|Guide to Architect Secure AI Agents (2026-02-19)]]
 - [[wiki/sources/2026-02-21-y-combinator-agent-economy|The AI Agent Economy Is Here (2026-02-21)]]
+- [[wiki/sources/2026-02-24-google-cloud-tech-live-getting-started-antigravity|Google Cloud Live: Getting started with Antigravity (2026-02-24)]]

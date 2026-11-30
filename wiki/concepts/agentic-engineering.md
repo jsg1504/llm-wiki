@@ -3,7 +3,7 @@ title: Agentic Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-12-01
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit, 2026-02-24-google-cloud-tech-live-getting-started-antigravity]
 tags: [agentic-engineering, coding-agent, workflow]
 status: draft
 ---
@@ -39,6 +39,9 @@ status: draft
 - **[[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]:** session의 약 80%를 plan mode로 시작하고 ([26:45](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1605s)), 최근 모델은 계획이 좋으면 거의 그대로 실행한다고 한다 ([27:16](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1636s)). 그러면서도 plan mode의 수명은 길지 않다고 본다 ([24:52](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1492s)). plugins 기능은 engineer가 spec을 주고 ([22:54](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1374s)) agent 무리가 며칠 동안 사람의 개입이 거의 없이 만들었다고 한다 ([22:22](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1342s)). 제작자가 자기 제품에 대해 말한 **일화 하나**다.
   > 💭 Claude의 해석: 긴 spec을 넘기는 방식에 대한 비판의 반례가 될 수 있지만, 실패율과 비용이 없어 일반화할 수 없다.
 
+- **[[2026-02-24-google-cloud-tech-live-getting-started-antigravity|Antigravity 제작진 방송]]:** planning이 기본 mode다 ([59:36](https://www.youtube.com/watch?v=9eesXjCHlOo&t=3576s)). 제작진 한 사람은 시간의 약 80%를 구현 계획을 다듬는 데 쓰고 ([58:33](https://www.youtube.com/watch?v=9eesXjCHlOo&t=3513s)), 계획이 없으면 작업을 버릴 가능성이 커진다고 본다 ([59:04](https://www.youtube.com/watch?v=9eesXjCHlOo&t=3544s)).
+  > 💭 Claude의 해석: Boris Cherny의 80%는 plan mode로 시작하는 **session**의 비율이고, 이쪽은 **시간**의 비율이다. 서로 확인해 주는 수치가 아니다.
+
 Peter Steinberger는 이런 방식이 누군가에게는 맞을 수도 있다고 하므로 ([1:09:24](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4164s)) IBM의 권고와 동시에 성립한다. 실제 결과를 비교한 소스가 더 쌓이면 다시 판단한다.
 
 ### 설계 문서 대신 병렬 구현
@@ -54,6 +57,8 @@ Peter Steinberger는 이런 방식이 누군가에게는 맞을 수도 있다고
 ## 코드를 어디까지 보는가
 
 Peter Steinberger는 코드를 다 읽지 않는다 ([42:04](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2524s)). [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]의 발언은 **지금의 방식과 앞으로의 전망**으로 나누어 읽어야 한다. 지금은 architecture를 설계하고 code review를 하며, Codex에 모두 맡기고 눈감지 않는다 ([15:50](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=950s)). 앞으로는 올바름을 증명하거나 안전하게 제약하는 guardrail로 ([27:51](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1671s)) 코드를 보지 않고 입출력만 볼 수 있게 된다고 전망한다 ([28:21](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1701s)).
+
+[[2026-02-24-google-cloud-tech-live-getting-started-antigravity|Antigravity 제작진 방송]]도 과정보다 결과의 검증에 초점을 둔다고 한다 ([23:45](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1425s)). 여러 agent를 돌릴 때는 하나하나의 행동보다 동작하는지, 보기에 좋은지를 본다는 것이다 ([24:17](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1457s)). 다만 browser 확인이 integration test를 대신하지는 않는다고 한다 ([27:35](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1655s)).
 
 ## 앞 단계: 무엇을 만들지 정하는 일
 
@@ -86,6 +91,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Related
 
+- [[antigravity]] — 계획과 여러 agent의 관리를 앞세운 제품
 - [[claude-code]] — plan mode와 여러 session을 함께 쓰는 제품
 - [[peter-steinberger]] — 자신의 방식을 이 이름으로 부르는 사람
 - [[software-engineering]] — 코드 작성보다 넓은 일과 시스템 역량
@@ -105,3 +111,4 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
 - [[wiki/sources/2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI: How AI is reshaping the craft (2026-02-23)]]
+- [[wiki/sources/2026-02-24-google-cloud-tech-live-getting-started-antigravity|Google Cloud Live: Getting started with Antigravity (2026-02-24)]]

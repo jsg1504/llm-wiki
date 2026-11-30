@@ -3,7 +3,7 @@ title: Software Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-12-01
-sources: [2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]
+sources: [2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit, 2026-02-24-google-cloud-tech-live-getting-started-antigravity]
 tags: [software-engineering, abstraction, history, automation]
 status: draft
 ---
@@ -64,6 +64,8 @@ Grady Booch는 software engineering을 정적·동적 힘의 균형을 잡아 �
 
 [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]은 기본기가 여전히 매우 중요하다고 본다. 전체 architecture를 설계하고 code review를 하며 ([15:50](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=950s)), codebase의 구조와 guardrail이 맞으면 신입도 매우 생산적이라고 한다 ([16:22](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=982s)). 뛰어난 신입 한 사람의 사례를 들 뿐 ([14:46](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=886s)) 기본기를 실제로 얻었는지 잰 자료는 없다.
 
+[[2026-02-24-google-cloud-tech-live-getting-started-antigravity|Antigravity 제작진 방송]]은 신입이 도구로 0에서 90%까지 갈 수 있고, 시니어는 마지막 5%를 다룰 줄 안다고 본다 ([51:33](https://www.youtube.com/watch?v=9eesXjCHlOo&t=3093s), [52:03](https://www.youtube.com/watch?v=9eesXjCHlOo&t=3123s)). 모든 경력에서 도구를 받아들이는 태도가 중요하다고 한다 ([52:03](https://www.youtube.com/watch?v=9eesXjCHlOo&t=3123s)). 수치는 비유이며 측정된 것이 아니다.
+
 ### 역할의 경계
 
 [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]에 따르면 디자이너 ([7:16](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=436s))와 product manager도 코드를 쓴다 ([18:55](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1135s)). 그래도 사람이 쓰는 제품을 만드는 한 사람 디자이너와 product manager가 필요하다고 본다 ([18:25](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=1105s)).
@@ -84,6 +86,7 @@ Grady Booch는 software engineering을 정적·동적 힘의 균형을 잡아 �
 
 ## Related
 
+- [[antigravity]] — 여러 agent의 감독을 앞세운 제품
 - [[claude-code]] — 역할의 변화를 전망하는 제작자의 제품
 - [[agentic-engineering]] — 사람이 시스템을 설계하고 agent가 구현하는 방식
 - [[vibe-coding]] — 버릴 소프트웨어와 오래갈 소프트웨어의 구분
@@ -98,3 +101,4 @@ Grady Booch는 software engineering을 정적·동적 힘의 균형을 잡아 �
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
 - [[wiki/sources/2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI: How AI is reshaping the craft (2026-02-23)]]
+- [[wiki/sources/2026-02-24-google-cloud-tech-live-getting-started-antigravity|Google Cloud Live: Getting started with Antigravity (2026-02-24)]]

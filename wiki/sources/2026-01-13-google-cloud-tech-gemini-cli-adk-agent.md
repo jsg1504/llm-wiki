@@ -2,7 +2,7 @@
 title: "Build an AI agent with Gemini CLI and Agent Development Kit"
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 source_file: ../../raw/videos/2026-01-13-google-cloud-tech-gemini-cli-adk-agent.md
 source_url: https://www.youtube.com/watch?v=YXOipluh87g
 author: Google Cloud Tech
@@ -37,6 +37,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-24-google-cloud-tech-live-getting-started-antigravity]] — 같은 조직의 후속 영상, 편집기에서 agent 관리로
 - [[2026-02-19-ibm-technology-architect-secure-agents]] — 결과의 측정을 강조하는 평가
 - [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — 지침 파일을 최소로 두는 관점
 - [[2026-01-31-ibm-technology-what-is-vibe-coding]] — 버전 관리를 함께 권하는 vibe coding 설명

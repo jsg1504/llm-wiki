@@ -3,7 +3,7 @@ title: Agent Security
 type: concept
 created: 2026-11-30
 updated: 2026-12-01
-sources: [2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents, 2026-02-21-y-combinator-agent-economy]
+sources: [2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents, 2026-02-21-y-combinator-agent-economy, 2026-02-24-google-cloud-tech-live-getting-started-antigravity]
 tags: [agent-security, zero-trust, credentials, prompt-injection]
 status: draft
 ---
@@ -89,15 +89,24 @@ IBM zero trust 영상이 드는 공격 지점과 방어 수단이다. 짝은 이
 
 [[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]에 따르면 Cowork는 Claude Code를 감싼 비개발자용 제품이다 ([48:28](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=2908s)). 모든 코드를 virtual machine에서 실행하고, 삭제 방지와 권한 확인 같은 guardrail을 두었다고 한다 ([49:00](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=2940s)). 제작사의 설명이며 효과를 시험한 자료는 없다.
 
+[[2026-02-24-google-cloud-tech-live-getting-started-antigravity|Antigravity 제작진 방송]]은 다음 장치를 든다. 제작진의 설명이며 시험 결과는 없다.
+
+- browser가 접근할 domain의 allow list와 실행할 terminal 명령의 지정 ([56:29](https://www.youtube.com/watch?v=9eesXjCHlOo&t=3389s))
+- terminal 명령의 실행 전 확인을 기본으로 둠, workspace 밖의 파일을 해치지 않게 하는 sandbox mode ([57:01](https://www.youtube.com/watch?v=9eesXjCHlOo&t=3421s))
+- browser의 접근에 대한 승인 ([21:42](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1302s))
+
+> 💭 Claude의 해석: 제작진 한 사람은 Google Docs에 로그인된 browser를 agent에게 쓰게 한다 ([28:05](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1685s)). 이는 사용자의 권한을 빌려주는 것이다. domain allow list는 **갈 곳**을 제한하지만 **그 안에서 할 일**을 제한하지 않는다. agent가 문서를 읽으므로 아래의 간접 prompt injection과도 이어진다.
+
 ## 열린 쟁점
 
 - **탐지인가 강제인가.** 두 IBM 보안 영상은 검사와 권한 제한을 함께 들지만 어느 쪽이 더 확실한지 비교하지 않는다.
 - **의도를 어떻게 확인하는가.** IBM zero trust 영상은 agent와 사용자의 의도가 맞아야 한다고 하지만 ([5:41](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=341s)) 판정 방법은 설명하지 않는다. 안전한 agent 설계 영상은 이상 행동의 관찰을 더하지만 ([11:03](https://www.youtube.com/watch?v=UMYtqHptYvA&t=663s)) 의도의 판정은 다루지 않는다.
 - **간접 prompt injection.** IBM zero trust 영상은 direct prompt injection만 이름으로 다룬다 ([6:37](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=397s)). 안전한 agent 설계 영상은 MCP 경로의 gateway에서도 prompt injection을 살필 수 있다고 하지만 ([10:32](https://www.youtube.com/watch?v=UMYtqHptYvA&t=632s)) 간접 공격으로 설명하지 않는다.
-- **실행 환경의 격리.** IBM zero trust 영상은 기존 환경의 micro-segmentation을 들지만 ([4:03](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=243s)) agent를 격리해 실행하는 방법은 다루지 않는다. 안전한 agent 설계 영상은 sandbox를 권하지만 ([6:12](https://www.youtube.com/watch?v=UMYtqHptYvA&t=372s)) 구현 방법은 설명하지 않는다. Cowork의 VM은 위에 적은 사례다.
+- **실행 환경의 격리.** IBM zero trust 영상은 기존 환경의 micro-segmentation을 들지만 ([4:03](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=243s)) agent를 격리해 실행하는 방법은 다루지 않는다. 안전한 agent 설계 영상은 sandbox를 권하지만 ([6:12](https://www.youtube.com/watch?v=UMYtqHptYvA&t=372s)) 구현 방법은 설명하지 않는다. Cowork의 VM과 Antigravity의 sandbox mode는 위에 적은 사례다.
 
 ## Related
 
+- [[antigravity]] — 권한의 경계를 둔 구현 사례
 - [[agent-evaluation]] — 결과와 과정을 재는 일
 - [[claude-code]] — 비개발자용 제품에 보호 장치를 더한 사례
 - [[ai-agent]] — 보호할 대상과 자율성
@@ -113,3 +122,4 @@ IBM zero trust 영상이 드는 공격 지점과 방어 수단이다. 짝은 이
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
 - [[wiki/sources/2026-02-19-ibm-technology-architect-secure-agents|Guide to Architect Secure AI Agents (2026-02-19)]]
 - [[wiki/sources/2026-02-21-y-combinator-agent-economy|The AI Agent Economy Is Here (2026-02-21)]]
+- [[wiki/sources/2026-02-24-google-cloud-tech-live-getting-started-antigravity|Google Cloud Live: Getting started with Antigravity (2026-02-24)]]

@@ -31,6 +31,8 @@ status: draft
 
 - **ADK (Agent Development Kit)** — agent 제작 도구. 영상에서는 MCP 도구 정의와 `adk eval` 평가에 쓴다 ([[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]], [10:18](https://www.youtube.com/watch?v=YXOipluh87g&t=618s), [11:37](https://www.youtube.com/watch?v=YXOipluh87g&t=697s)). [[agent-evaluation]] 참조.
 - **CLI (Command Line Interface)** — 터미널에서 명령으로 쓰는 도구. 영상에서는 agent가 bash로 쓰는 도구 형태로 MCP와 비교한다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]], [1:22:19](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4939s), [1:22:49](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4969s)). [[ai-agent]] 참조.
+- **Antigravity** — Google의 agent 개발 도구 ([[2026-02-24-google-cloud-tech-live-getting-started-antigravity]], [4:54](https://www.youtube.com/watch?v=9eesXjCHlOo&t=294s)). [[antigravity]] 참조.
+- **artifact** — Antigravity에서 정보나 의도를 사용자에게 전하려고 agent가 만드는 것 ([[2026-02-24-google-cloud-tech-live-getting-started-antigravity]], [12:47](https://www.youtube.com/watch?v=9eesXjCHlOo&t=767s), [13:17](https://www.youtube.com/watch?v=9eesXjCHlOo&t=797s)). [[antigravity]] 참조.
 - **Codex** — OpenAI의 coding agent. 발표자들은 도구와 extension, agent를 거쳐 teammate가 되었다고 본다 ([[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]], [0:57](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=57s)). [[agentic-engineering]] 참조.
 - **DevSecOps** — 개발과 운영을 통합한 흐름의 시작·중간·끝에 보안을 넣는 방식 ([[2026-02-19-ibm-technology-architect-secure-agents]], [3:21](https://www.youtube.com/watch?v=UMYtqHptYvA&t=201s)). [[agent-security]] 참조.
 - **drift** — 영상에서는 모델이나 시스템 설정이 시간이 지나며 예상과 다르게 바뀌는 것을 가리킨다 ([[2026-02-19-ibm-technology-architect-secure-agents]], [12:38](https://www.youtube.com/watch?v=UMYtqHptYvA&t=758s)). [[agent-security]] 참조.

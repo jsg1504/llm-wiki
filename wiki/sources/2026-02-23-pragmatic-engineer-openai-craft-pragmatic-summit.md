@@ -40,6 +40,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-24-google-cloud-tech-live-getting-started-antigravity]] — 과정보다 결과를 확인하는 방식
 - [[agentic-engineering]] — 병렬 구현, 병목, 지금의 review와 전망
 - [[closing-the-loop]] — 밤샘 QA
 - [[agent-evaluation]] — 검증의 독립성

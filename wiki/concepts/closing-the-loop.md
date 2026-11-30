@@ -3,7 +3,7 @@ title: Closing the Loop
 type: concept
 created: 2026-11-30
 updated: 2026-12-01
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit, 2026-02-24-google-cloud-tech-live-getting-started-antigravity]
 tags: [closing-the-loop, verification, testing]
 status: draft
 ---
@@ -46,6 +46,12 @@ Peter Steinberger는 coding agent를 잘 쓰는 "큰 비결"로 loop를 닫는 �
 
 [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI Codex 팀 대담]]은 Codex가 스스로 시험할 환경과 skill을 갖추고, 밤새 QA를 loop로 돌려 regression을 표시하게 한다고 말한다 ([9:20](https://www.youtube.com/watch?v=Bo6Gtq3nMXc&t=560s)). 시험 기준을 누가 쓰는지와 찾아낸 결함의 수는 나오지 않는다.
 
+## browser로 확인하기
+
+[[2026-02-24-google-cloud-tech-live-getting-started-antigravity|Antigravity 제작진 방송]]에서 agent는 앱을 browser로 열어 접속할 수 없음을 보고 스스로 고치려 한다 ([20:38](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1238s), [21:10](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1270s)). 다만 이 확인은 integration test를 대신하지 않고, 다른 페이지가 눈에 띄게 깨지지 않았는지 보는 정도라고 한다 ([27:35](https://www.youtube.com/watch?v=9eesXjCHlOo&t=1655s)). Peter Steinberger는 browser loop가 너무 느리다며 CLI를 쓰지만 ([1:01:07](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3667s)), 시점과 도구, 목적이 달라 **강조점의 차이**다.
+
+> 💭 Claude의 해석: 시연은 화면을 확인했지만 agent가 모은 메달 수를 출처와 대조하지는 않았다 ([15:56](https://www.youtube.com/watch?v=9eesXjCHlOo&t=956s)). **보이는 것이 맞는지**와 **내용이 맞는지**는 다른 검증이다.
+
 ## 평가와의 구분
 
 > 💭 Claude의 해석이며 영상들의 주장이 아니다.
@@ -67,6 +73,7 @@ loop는 측정하는 것만 보장한다. 테스트도 모델이 쓰므로 ([1:0
 
 ## Related
 
+- [[antigravity]] — browser로 결과를 확인하는 제품
 - [[claude-code]] — 검증 도구를 먼저 준 사례
 - [[vibe-coding]] — 실행하고 고치기를 되풀이하는 개발 방식
 - [[agentic-engineering]] — 이 원칙을 중심에 둔 작업 방식
@@ -80,3 +87,4 @@ loop는 측정하는 것만 보장한다. 테스트도 모델이 쓰므로 ([1:0
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
 - [[wiki/sources/2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit|OpenAI: How AI is reshaping the craft (2026-02-23)]]
+- [[wiki/sources/2026-02-24-google-cloud-tech-live-getting-started-antigravity|Google Cloud Live: Getting started with Antigravity (2026-02-24)]]

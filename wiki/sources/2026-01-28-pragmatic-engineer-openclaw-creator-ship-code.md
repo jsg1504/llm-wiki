@@ -44,6 +44,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Connections
 
+- [[2026-02-24-google-cloud-tech-live-getting-started-antigravity]] — browser loop에 대한 다른 평가
 - [[2026-02-23-pragmatic-engineer-openai-craft-pragmatic-summit]] — 지금의 review와 코드를 보지 않는다는 전망
 - [[2026-02-19-ibm-technology-architect-secure-agents]] — API key 일화에 대입할 과도한 접근과 sandbox
 - [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — plan mode와 spec에 대한 다른 사례

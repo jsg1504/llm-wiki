@@ -2,7 +2,7 @@
 title: "Guide to Architect Secure AI Agents: Best Practices for Safety"
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 source_file: ../../raw/videos/2026-02-19-ibm-technology-architect-secure-agents.md
 source_url: https://www.youtube.com/watch?v=UMYtqHptYvA
 author: IBM Technology
@@ -38,6 +38,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-24-google-cloud-tech-live-getting-started-antigravity]] — sandbox와 권한의 구현 사례
 - [[agent-security]] — 위협, 통제, 개발 주기, 감시
 - [[agent-evaluation]] — evaluation first
 - [[ai-agent]] — 정의와 확률적 결정
