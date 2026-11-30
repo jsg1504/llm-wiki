@@ -35,3 +35,7 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 ## [2026-11-30 23:16] manual | 커밋 범위 규칙을 git hook으로 강제
 - touched: [[log]], CLAUDE.md (§9·§10), README.md, .githooks/{pre-commit,pre-merge-commit,pre-push}, scripts/check-commit-scope.sh, scripts/bootstrap.sh
 - notes: 기능·콘텐츠 혼합 커밋, pure의 콘텐츠, agentic으로의 pure merge를 거부. log.md 기록은 기능 커밋 다음의 별도 커밋으로 변경.
+
+## [2026-11-30 23:26] manual | 영상 transcript 수집 도구 추가
+- touched: [[log]], CLAUDE.md (§1.1), .claude/skills/source-ingest/SKILL.md (§1.1), .gitignore, scripts/fetch-video.py
+- notes: pure 5d6cc66을 cherry-pick. fetch-video.py로 raw/videos/에 새 transcript 추가만 허용(덮어쓰기·수정·삭제는 계속 금지). repo가 public이므로 raw/videos/는 git에서 제외.
