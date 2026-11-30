@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# 커밋 범위 규칙 (CLAUDE.md §10). 판정은 scripts/check-commit-scope.sh가 한다.
+exec "$(git rev-parse --show-toplevel)/scripts/check-commit-scope.sh" pre-push "$@"

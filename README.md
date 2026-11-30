@@ -67,6 +67,7 @@ cd llm-wiki
 chmod +x .claude/hooks/*.sh
 git init
 git add -A && git commit -m "bootstrap: llm-wiki scaffolding"
+git config core.hooksPath .githooks   # 커밋 범위 검사 (clone마다 한 번, 최초 커밋 뒤에)
 ```
 
 ### 2. Claude Code로 진입

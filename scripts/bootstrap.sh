@@ -10,7 +10,7 @@ echo
 
 # 1. hook 실행 권한
 echo "→ hook 실행 권한 부여..."
-chmod +x .claude/hooks/*.sh
+chmod +x .claude/hooks/*.sh .githooks/* scripts/check-commit-scope.sh
 echo "  ✓ done"
 
 # 2. 의존성 점검
@@ -38,6 +38,20 @@ if [ ! -d .git ]; then
   else
     echo "  ⏭️  skip"
   fi
+fi
+
+# 3-1. git hook 연결 (clone마다 한 번 필요. 최초 커밋은 기능과 콘텐츠가 섞이므로 그 뒤에 설정)
+echo "→ git hook 연결..."
+if [ "$(git rev-parse --show-toplevel 2>/dev/null)" = "$(pwd -P)" ]; then
+  HOOKS_PATH=$(git config core.hooksPath || true)
+  if [ -z "$HOOKS_PATH" ] || [ "$HOOKS_PATH" = ".githooks" ]; then
+    git config core.hooksPath .githooks
+    echo "  ✓ done"
+  else
+    echo "  ⚠️  core.hooksPath가 이미 '$HOOKS_PATH'입니다. 바꾸지 않았습니다."
+  fi
+else
+  echo "  ⏭️  skip (git 저장소 아님). git init 후: git config core.hooksPath .githooks"
 fi
 
 # 4. 디렉토리 무결성 점검
