@@ -43,6 +43,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — 코딩과 직함에 대한 다른 전망
 - [[software-engineering]] — 정의, 추상화의 역사, 자동화 범위 논쟁
 - [[agentic-engineering]] — 시스템 이해라는 공통점
 - [[vibe-coding]] — 버릴 소프트웨어와 오래갈 소프트웨어

@@ -3,7 +3,7 @@ title: AI Agent
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust]
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -75,6 +75,8 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|Grady Booch 인터뷰]]는 여러 agent의 문제가 이미 다뤄진 적이 있으므로 시스템 이론을 보라고 한다. Minsky의 Society of Mind를 여러 agent를 시스템으로 설계하는 길잡이로 든다 ([1:11:47](https://www.youtube.com/watch?v=OfMAtaocvJw&t=4307s)). 구체적인 설계 방법은 설명하지 않는다. [[software-engineering]] 참조.
 
+[[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]는 새 context window를 가진 agent들이 서로의 내용에 오염되지 않아 더 많은 능력을 낸다고 본다 ([21:51](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1311s)). 알맞게 배치하고 소통하게 하면 더 큰 것을 만든다고 한다 ([22:22](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1342s)). subagent는 재귀적으로 실행한 Claude Code이며 주 agent가 prompt한다 ([23:25](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1405s)). 성공 사례로 plugins 기능을 들지만 비용과 실패율은 말하지 않는다 ([22:22](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1342s)).
+
 ## 해석: LLM과 agent 사이
 
 > 💭 Claude의 해석이며 영상의 주장이 아니다.
@@ -85,6 +87,7 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 ## Related
 
+- [[claude-code]] — subagent를 쓰는 coding agent
 - [[agent-security]] — 늘어난 능력의 위협과 통제
 - [[peter-steinberger]] — CLI를 선호하는 쪽
 - [[software-engineering]] — 자동화의 범위와 시스템 역량
@@ -103,3 +106,4 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 - [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
 - [[wiki/sources/2026-02-10-ibm-technology-securing-agents-zero-trust|Securing AI Agents with Zero Trust (2026-02-10)]]
+- [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]

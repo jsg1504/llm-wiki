@@ -3,7 +3,7 @@ title: Software Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
+sources: [2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
 tags: [software-engineering, abstraction, history, automation]
 status: draft
 ---
@@ -49,8 +49,10 @@ Grady Booch는 software engineering을 정적·동적 힘의 균형을 잡아 �
 - **진행자가 전한 Dario Amodei의 전망:** software engineering이 12개월 안에 자동화될 수 있다 ([57:53](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3473s)). 원문과 대조하지 못했다.
 - **Grady Booch:** 가속은 인정하지만 전망은 크게 틀렸다고 본다 ([59:26](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3566s)). software engineer의 결정 문제를 다루지 않고 가장 낮은 수준의 자동화에 집중하며 ([59:57](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3597s), [1:00:28](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3628s)), 컴퓨팅의 세계는 web 중심 시스템보다 훨씬 넓다고 한다 ([1:01:32](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3692s)). Amodei가 회사를 이끌며 이해관계자에게 말해야 하는 처지라는 점도 든다 ([58:55](https://www.youtube.com/watch?v=OfMAtaocvJw&t=3535s)).
 - **Peter Steinberger:** 제품 감각과 주도성을 가진 소수로 회사를 30% 규모로 줄일 수 있다고 전망한다 ([[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]], [1:07:52](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4072s), [1:35:26](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5726s), [1:35:56](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5756s)). 회사의 규모에 대한 말이라 특정 역량의 수요가 커진다는 Booch의 전망과 동시에 성립할 수 있다.
+- **Boris Cherny:** 코딩은 모두에게 풀리고 software engineer라는 직함이 사라지기 시작한다고 전망한다. 그 일을 하는 사람은 spec을 쓰고 사용자와도 대화하게 된다고 본다 ([[2026-02-17-y-combinator-inside-claude-code-boris-cherny]], [44:47](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=2687s)). Claude Code 제작자의 전망이다.
+  > 💭 Claude의 해석: **직함과 코딩**에 대한 말이라, 코드보다 넓은 **일**이 남는다는 Booch의 주장과 동시에 성립할 수 있다.
 
-이 영상들은 세 전망을 뒷받침하는 측정 자료를 제시하지 않는다. Amodei의 발언을 직접 담은 소스가 나오면 모순 등록을 다시 판단한다.
+이 영상들은 이 전망들을 뒷받침하는 측정 자료를 제시하지 않는다. Amodei의 발언을 직접 담은 소스가 나오면 모순 등록을 다시 판단한다.
 
 ## 옮겨 갈 역량
 
@@ -68,6 +70,7 @@ Grady Booch는 software engineering을 정적·동적 힘의 균형을 잡아 �
 
 ## Related
 
+- [[claude-code]] — 역할의 변화를 전망하는 제작자의 제품
 - [[agentic-engineering]] — 사람이 시스템을 설계하고 agent가 구현하는 방식
 - [[vibe-coding]] — 버릴 소프트웨어와 오래갈 소프트웨어의 구분
 - [[ai-agent]] — 자동화를 맡는 시스템
@@ -79,3 +82,4 @@ Grady Booch는 software engineering을 정적·동적 힘의 균형을 잡아 �
 - [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]
 - [[wiki/sources/2026-02-02-y-combinator-cursor-for-product-managers|Cursor for Product Managers (2026-02-02)]]
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
+- [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]

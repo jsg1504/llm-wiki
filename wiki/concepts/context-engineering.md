@@ -3,7 +3,7 @@ title: Context Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
 tags: [context-engineering, guardrails, memory]
 status: draft
 ---
@@ -36,6 +36,12 @@ Peter Steinberger는 context engineering이라는 말로 설명하지는 않지�
 - **다른 프로젝트 참조:** 이미 문제를 해결한 폴더를 보게 한다. 다시 설명하다 생기는 실수를 줄인다 ([1:41:03](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6063s), [1:41:33](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6093s)).
 - **agent에 맞춘 구조:** 사람이 좋아하는 방식보다 모델이 다루기 쉬운 codebase를 설계한다 ([1:36:30](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5790s)).
 
+## 지침을 얼마나 둘 것인가
+
+[[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]는 모델을 궤도에 올리는 **최소한의 지침**을 권한다. CLAUDE.md가 너무 길어지면 지우고, 모델이 벗어날 때 조금씩 다시 더하라고 한다. 새 모델일수록 더할 것이 줄어든다고 본다 ([10:03](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=603s)). 팀에서는 막을 수 있던 실수를 보면 공유 파일에 더한다 ([9:31](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=571s)). Google Cloud 영상은 무엇을 담을지를, 이 영상은 얼마나 줄일지를 말하므로 강조점이 다르다.
+
+여러 agent를 쓸 때는 서로의 내용이나 자기의 이전 내용에 오염되지 않은 새 context window를 주는 방법도 든다 ([21:51](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1311s)). [[ai-agent]] 참조.
+
 ## 해석: 지침과 강제의 구분
 
 > 💭 Claude의 해석이며 영상의 주장이 아니다.
@@ -44,6 +50,7 @@ Peter Steinberger는 context engineering이라는 말로 설명하지는 않지�
 
 ## Related
 
+- [[claude-code]] — 최소한의 지침을 권하는 제작자의 제품
 - [[ai-agent]] — 지침과 맥락을 받는 대상
 - [[agentic-engineering]] — 사전 설계를 덜 하고 대화로 계획하는 방식
 - [[vibe-coding]] — context engineering이 이탈을 줄이려는 대상
@@ -52,3 +59,4 @@ Peter Steinberger는 context engineering이라는 말로 설명하지는 않지�
 ## Sources
 - [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
+- [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]

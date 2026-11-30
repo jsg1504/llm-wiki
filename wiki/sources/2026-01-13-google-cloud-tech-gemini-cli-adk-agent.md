@@ -37,6 +37,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — 지침 파일을 최소로 두는 관점
 - [[2026-01-31-ibm-technology-what-is-vibe-coding]] — 버전 관리를 함께 권하는 vibe coding 설명
 - [[agentic-engineering]] — 사전 설계에 대한 강조점의 비교
 - [[closing-the-loop]] — 판정(평가)과 반복 수정의 비교

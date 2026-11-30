@@ -38,6 +38,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — 실행 환경의 보호 장치 사례
 - [[agent-security]] — 원칙, 위협, 방어 수단
 - [[ai-agent]] — 자율성과 권한
 - [[openclaw]] — 자격 증명과 접근 범위의 사례

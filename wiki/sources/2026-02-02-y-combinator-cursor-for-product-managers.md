@@ -33,6 +33,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — 역할이 넓어진다는 전망
 - [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]] — 코드 작성은 일의 일부라는 주장
 - [[agentic-engineering]] — 구현에 앞서 무엇을 만들지 정하는 일
 - [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]] — 원하는 것을 언제 알 수 있는지에 대한 다른 강조점

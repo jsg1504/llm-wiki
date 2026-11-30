@@ -95,3 +95,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[openclaw]], [[ai-agent]], [[vibe-coding]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-01-31-ibm-technology-what-is-vibe-coding]]·[[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]] (Connections), [[index]], [[glossary]] (NHI, prompt injection, zero trust), 2026_ai_agent_videos_monthly.md (8/232)
 - contradictions: 없음. OpenClaw의 공개 Discord 연결은 권고와 어긋나는 행동이지 반대 주장이 아님.
 - notes: 게시자 제공 자막. 위협과 방어의 짝은 위키에서 정리한 것이며 OpenClaw 대입은 해석으로 표시. zero trust·NHI·prompt injection·sandbox 독립 페이지는 이후 IBM 보안 영상까지 보류.
+
+## [2026-11-30 23:54] ingest | Inside Claude Code With Its Creator Boris Cherny
+- source: [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]]
+- created: [[claude-code]]
+- updated: [[context-engineering]], [[agentic-engineering]], [[ai-agent]], [[closing-the-loop]], [[software-engineering]], [[agent-security]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-02-02-y-combinator-cursor-for-product-managers]]·[[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]]·[[2026-02-10-ibm-technology-securing-agents-zero-trust]] (Connections), [[index]], [[glossary]] (latent demand, plan mode, scaffolding, subagent), 2026_ai_agent_videos_monthly.md (9/232)
+- contradictions: 등록 없음. 직함의 전망과 plugins 사례는 [[software-engineering]]과 [[agentic-engineering]]의 열린 쟁점에 기록.
+- notes: 자동 자막. 제작자와 정리한 Claude의 이해관계를 명시. 사내 자체 집계 수치는 source 페이지와 [[claude-code]]의 주의점에만 기록. Boris Cherny·Anthropic·Cowork·subagent·MCP 독립 페이지는 보류.

@@ -3,7 +3,7 @@ title: Agentic Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
 tags: [agentic-engineering, coding-agent, workflow]
 status: draft
 ---
@@ -35,6 +35,9 @@ status: draft
 - **[[2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Google Cloud 영상]]:** 개발 전 설계 문서로 목표를 명확히 한다 ([9:12](https://www.youtube.com/watch?v=YXOipluh87g&t=552s)). [[context-engineering]] 참조. 서로 부정하는 주장은 아니며 **강조점이 다르다.**
 
 - **[[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]:** agent가 따를 명확한 개요를 주고 원하는 결과를 하나씩 지워가는 spec-driven development를 권한다 ([4:02](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=242s)).
+
+- **[[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]:** session의 약 80%를 plan mode로 시작하고 ([26:45](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1605s)), 최근 모델은 계획이 좋으면 거의 그대로 실행한다고 한다 ([27:16](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1636s)). 그러면서도 plan mode의 수명은 길지 않다고 본다 ([24:52](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1492s)). plugins 기능은 engineer가 spec을 주고 ([22:54](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1374s)) agent 무리가 며칠 동안 사람의 개입이 거의 없이 만들었다고 한다 ([22:22](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=1342s)). 제작자가 자기 제품에 대해 말한 **일화 하나**다.
+  > 💭 Claude의 해석: 긴 spec을 넘기는 방식에 대한 비판의 반례가 될 수 있지만, 실패율과 비용이 없어 일반화할 수 없다.
 
 Peter Steinberger는 이런 방식이 누군가에게는 맞을 수도 있다고 하므로 ([1:09:24](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4164s)) IBM의 권고와 동시에 성립한다. 실제 결과를 비교한 소스가 더 쌓이면 다시 판단한다.
 
@@ -69,6 +72,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Related
 
+- [[claude-code]] — plan mode와 여러 session을 함께 쓰는 제품
 - [[peter-steinberger]] — 자신의 방식을 이 이름으로 부르는 사람
 - [[software-engineering]] — 코드 작성보다 넓은 일과 시스템 역량
 - [[ai-agent]] — 병렬로 다루는 대상의 정의와 권한 문제
@@ -85,3 +89,4 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 - [[wiki/sources/2026-02-02-y-combinator-cursor-for-product-managers|Cursor for Product Managers (2026-02-02)]]
 - [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
+- [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]

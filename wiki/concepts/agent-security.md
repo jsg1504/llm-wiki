@@ -3,7 +3,7 @@ title: Agent Security
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps]
+sources: [2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny]
 tags: [agent-security, zero-trust, credentials, prompt-injection]
 status: draft
 ---
@@ -55,15 +55,20 @@ status: draft
 - **공격이 없어도 권한 문제는 생긴다.** 사용자를 도우려는 agent가 지시받지 않은 key를 썼다. vault와 just in time으로 줄일 수 있지만, agent가 vault를 자유롭게 열 수 있다면 같은 문제가 남는다.
 - **두 질문을 나눠야 한다.** 주인 구분은 **누구의 말을 듣는가**, 최소 권한은 **무엇을 할 수 있는가**를 다룬다. 침해를 가정하면 앞의 장치가 뚫린 뒤의 피해까지 설계해야 한다.
 
+## 실행 환경의 보호 장치
+
+[[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]에 따르면 Cowork는 Claude Code를 감싼 비개발자용 제품이다 ([48:28](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=2908s)). 모든 코드를 virtual machine에서 실행하고, 삭제 방지와 권한 확인 같은 guardrail을 두었다고 한다 ([49:00](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=2940s)). 제작사의 설명이며 효과를 시험한 자료는 없다.
+
 ## 열린 쟁점
 
-- **탐지인가 강제인가.** 영상은 검사와 권한 제한을 함께 들지만 어느 쪽이 더 확실한지 비교하지 않는다.
+- **탐지인가 강제인가.** IBM zero trust 영상은 검사와 권한 제한을 함께 들지만 어느 쪽이 더 확실한지 비교하지 않는다.
 - **의도를 어떻게 확인하는가.** agent와 사용자의 의도가 맞아야 한다고 하지만 ([5:41](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=341s)) 판정 방법은 설명하지 않는다.
-- **간접 prompt injection.** 영상은 direct prompt injection만 이름으로 다룬다 ([6:37](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=397s)).
-- **실행 환경의 격리.** 영상은 기존 환경의 micro-segmentation을 들지만 ([4:03](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=243s)) agent를 격리해 실행하는 방법은 다루지 않는다.
+- **간접 prompt injection.** IBM zero trust 영상은 direct prompt injection만 이름으로 다룬다 ([6:37](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=397s)).
+- **실행 환경의 격리.** IBM zero trust 영상은 기존 환경의 micro-segmentation을 들지만 ([4:03](https://www.youtube.com/watch?v=d8d9EZHU7fw&t=243s)) agent를 격리해 실행하는 방법은 다루지 않는다. Cowork의 VM은 위에 적은 사례다.
 
 ## Related
 
+- [[claude-code]] — 비개발자용 제품에 보호 장치를 더한 사례
 - [[ai-agent]] — 보호할 대상과 자율성
 - [[openclaw]] — 자격 증명과 접근 범위의 사례
 - [[vibe-coding]] — API key를 코드에 넣지 않기
@@ -74,3 +79,4 @@ status: draft
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
+- [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
