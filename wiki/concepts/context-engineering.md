@@ -1,0 +1,43 @@
+---
+title: Context Engineering
+type: concept
+created: 2026-11-30
+updated: 2026-11-30
+sources: [2026-01-13-google-cloud-tech-gemini-cli-adk-agent]
+tags: [context-engineering, guardrails, memory]
+status: draft
+---
+
+# Context Engineering
+
+> LLM에 여러 수준의 지침을 주어 출력을 최적화하는 일.
+
+## Definition
+
+[[2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Google Cloud 영상]]은 agent를 만들기 전에 guardrail을 주는 일을 context engineering이라 부르고, 세 수준으로 나눈다 ([8:40](https://www.youtube.com/watch?v=YXOipluh87g&t=520s), [9:12](https://www.youtube.com/watch?v=YXOipluh87g&t=552s)).
+
+| 수준 | 담는 것 |
+|---|---|
+| system | 지시, prompt |
+| 단기 메모리 | 대화 기록, 설계 문서 |
+| 장기 메모리 | 정책, 스타일 가이드, guardrail |
+
+## Key Points
+
+- **설계 문서:** `agent_design.md`는 본격적인 개발 전에 목표와 기술 구현을 명확히 하는 청사진이다 ([9:12](https://www.youtube.com/watch?v=YXOipluh87g&t=552s)).
+- **규칙 파일:** `GEMINI.md`는 프로젝트 루트에 두는 코딩 지침이다. Gemini CLI가 자동으로 찾아 working memory에 로드한다 ([9:44](https://www.youtube.com/watch?v=YXOipluh87g&t=584s)).
+- **담은 내용:** 시연에서는 type hinting, docstring, naming convention, dependency 관리 같은 Python 모범 사례를 넣는다 ([9:44](https://www.youtube.com/watch?v=YXOipluh87g&t=584s)).
+
+## 해석: 지침과 강제의 구분
+
+> 💭 Claude의 해석이며 영상의 주장이 아니다.
+
+영상은 `GEMINI.md`를 agent가 "항상 따르는" 지침이라고 설명한다 ([9:44](https://www.youtube.com/watch?v=YXOipluh87g&t=584s)). 그러나 context에 로드되는 규칙은 지시일 뿐 위반을 막지는 못한다. 위반을 걸러내는 쪽은 [[agent-evaluation]]과 CI에 가깝다.
+
+## Related
+
+- [[vibe-coding]] — context engineering이 이탈을 줄이려는 대상
+- [[agent-evaluation]] — 지침이 지켜졌는지 사후에 검사하는 수단
+
+## Sources
+- [[wiki/sources/2026-01-13-google-cloud-tech-gemini-cli-adk-agent|Build an AI agent with Gemini CLI and ADK (2026-01-13)]]

@@ -39,3 +39,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 ## [2026-11-30 23:26] manual | 영상 transcript 수집 도구 추가
 - touched: [[log]], CLAUDE.md (§1.1), .claude/skills/source-ingest/SKILL.md (§1.1), .gitignore, scripts/fetch-video.py
 - notes: pure 5d6cc66을 cherry-pick. fetch-video.py로 raw/videos/에 새 transcript 추가만 허용(덮어쓰기·수정·삭제는 계속 금지). repo가 public이므로 raw/videos/는 git에서 제외.
+
+## [2026-11-30 23:28] ingest | Build an AI agent with Gemini CLI and Agent Development Kit
+- source: [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]
+- created: [[vibe-coding]], [[context-engineering]], [[agent-evaluation]]
+- updated: [[index]], [[glossary]] (MCP, ADK, Gemini CLI), 2026_ai_agent_videos_monthly.md (1/232)
+- contradictions: 없음 (첫 소스)
+- notes: 과거→현재 순서의 첫 영상. MCP·Gemini CLI·ADK의 독립 페이지와 topic은 근거가 쌓일 때까지 보류. Claude의 해석은 concept 본문에서 영상의 주장과 분리해 표시.

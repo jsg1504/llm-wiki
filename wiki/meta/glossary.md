@@ -2,7 +2,7 @@
 title: Glossary
 type: meta
 created: 2026-04-28
-updated: 2026-11-25
+updated: 2026-11-30
 status: draft
 ---
 
@@ -26,6 +26,12 @@ status: draft
 - **query** — 위키에 질문하는 작업. 의미 있는 답변은 synthesis로 저장 가능.
 - **lint** — 위키 건강 검진.
 - **curate** — 위키를 더 좋게 정리하는 작업 (rename, merge, split 등).
+
+## 도메인 용어
+
+- **ADK (Agent Development Kit)** — agent 제작 도구. 영상에서는 MCP 도구 정의와 `adk eval` 평가에 쓴다 ([[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]], [10:18](https://www.youtube.com/watch?v=YXOipluh87g&t=618s), [11:37](https://www.youtube.com/watch?v=YXOipluh87g&t=697s)). [[agent-evaluation]] 참조.
+- **Gemini CLI** — Gemini 모델을 터미널에서 자연어로 쓰는 AI 도구 ([[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]], [1:35](https://www.youtube.com/watch?v=YXOipluh87g&t=95s)). [[vibe-coding]] 참조.
+- **MCP (Model Context Protocol)** — MCP 서버를 통해 agent가 외부 도구·서비스와 상호작용하게 한다 ([[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]], [4:21](https://www.youtube.com/watch?v=YXOipluh87g&t=261s)).
 
 ---
 
