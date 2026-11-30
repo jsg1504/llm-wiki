@@ -266,7 +266,7 @@
 - [ ] **2026-02-19** · IBM Technology — [Guide to Architect Secure AI Agents: Best Practices for Safety](https://www.youtube.com/watch?v=UMYtqHptYvA) (`AI agent`)
 - [ ] **2026-02-17** · Y Combinator — [Inside Claude Code With Its Creator Boris Cherny](https://www.youtube.com/watch?v=PQU9o_5rHC4) (`Coding agent, Agentic engineering`)
 - [ ] **2026-02-10** · IBM Technology — [Securing AI Agents with Zero Trust](https://www.youtube.com/watch?v=d8d9EZHU7fw) (`AI agent`)
-- [ ] **2026-02-07** · Y Combinator — [OpenClaw Creator: Why 80% Of Apps Will Disappear](https://www.youtube.com/watch?v=4uzGDAoNOZc) (`AI agent, Coding agent`)
+- [x] **2026-02-07** · Y Combinator — [OpenClaw Creator: Why 80% Of Apps Will Disappear](https://www.youtube.com/watch?v=4uzGDAoNOZc) (`AI agent, Coding agent`)
 - [x] **2026-02-04** · The Pragmatic Engineer — [The third golden age of software engineering – thanks to AI, with Grady Booch](https://www.youtube.com/watch?v=OfMAtaocvJw) (`Coding agent, AI agent, Vibe coding`)
 - [x] **2026-02-02** · Y Combinator — [Cursor for Product Managers](https://www.youtube.com/watch?v=iLP0YyNwpTc) (`Coding agent`)
 

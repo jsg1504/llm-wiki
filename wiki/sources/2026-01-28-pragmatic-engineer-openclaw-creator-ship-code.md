@@ -44,6 +44,8 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Connections
 
+- [[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]] — 같은 사람의 후속 인터뷰와 대조
+- [[peter-steinberger]] — 게스트
 - [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]] — 줄 단위보다 시스템을 보는 관점
 - [[2026-02-02-y-combinator-cursor-for-product-managers]] — 원하는 것을 언제 알 수 있는지에 대한 다른 강조점
 - [[2026-01-31-ibm-technology-what-is-vibe-coding]] — spec과 코드 검토에 대한 다른 강조점

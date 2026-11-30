@@ -81,3 +81,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[agentic-engineering]], [[vibe-coding]], [[ai-agent]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-01-31-ibm-technology-what-is-vibe-coding]]·[[2026-02-02-y-combinator-cursor-for-product-managers]] (Connections), [[index]], [[glossary]] (levels of abstraction), 2026_ai_agent_videos_monthly.md (6/232)
 - contradictions: 등록 없음. Amodei의 전망은 진행자가 전한 말뿐이므로 [[software-engineering]]에 열린 쟁점으로 기록.
 - notes: 자동 자막. 광고 속 주장은 제외. 게스트가 IBM 소속이라 IBM Technology 영상들과 완전히 독립된 출처로 세지 않음. Grady Booch·multi-agent·Cursor·Claude 독립 페이지는 보류.
+
+## [2026-11-30 23:49] ingest | OpenClaw Creator: Why 80% Of Apps Will Disappear
+- source: [[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]]
+- created: [[peter-steinberger]]
+- updated: [[openclaw]], [[ai-agent]], [[agentic-engineering]], [[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]] (Connections), [[index]], [[glossary]] (soul.md, worktree), 2026_ai_agent_videos_monthly.md (7/232)
+- contradictions: 등록 없음. 음성 답변의 시간이 01-28과 어긋나지만 어림한 회상으로 보여 source 페이지와 [[peter-steinberger]]에 기록.
+- notes: 자동 자막. 01-28과 같은 사람의 말이므로 독립된 확인으로 세지 않음. 광고는 제외. Codex·Claude Code·MCP·multi-agent 독립 페이지는 보류. 초반 경력은 08-10 영상에서 보강.

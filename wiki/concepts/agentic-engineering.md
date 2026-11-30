@@ -3,7 +3,7 @@ title: Agentic Engineering
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]
+sources: [2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-02-y-combinator-cursor-for-product-managers, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps]
 tags: [agentic-engineering, coding-agent, workflow]
 status: draft
 ---
@@ -21,9 +21,12 @@ status: draft
 - **구조를 본다.** 많은 코드는 plumbing이라 다 읽지 않지만 ([42:04](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2524s)), 구조에는 신경을 많이 쓴다 ([41:32](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2492s)). 줄 단위가 아니라 시스템을 이해하며 설계한다 ([48:47](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2927s)).
 - **대화로 계획한다.** 선택지를 논의하고 "build"라고 할 때 만들게 한다 ([47:45](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2865s), [48:16](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2896s)).
 - **병렬로 돌린다.** 5~10개 agent를 쓰고 ([46:11](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=2771s)), 한 작업이 도는 동안 다른 작업으로 옮겨 다닌다 ([55:12](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=3312s)).
+- **worktree를 쓰지 않는다.** 모두 `main`인 저장소 사본을 여러 개 두고 `main`은 항상 출시할 수 있게 둔다. 여러 agent를 오가는 일이 이미 복잡하므로 branch 이름과 충돌 같은 다른 복잡성을 줄이려는 것이다 ([[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]], [19:23](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1163s), [19:54](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1194s)).
 - **loop를 닫는다.** [[closing-the-loop]] 참조.
 - **prompt를 검토한다.** PR의 코드보다 prompt를 더 많이 읽는다 ([1:47:55](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=6475s)). PR은 다시 쓰다시피 한다 ([1:37:31](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5851s)).
 - **local gate를 쓴다.** lint, build, check, 전체 테스트를 local에서 통과하면 merge한다 ([1:39:09](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5949s)).
+
+02-07 인터뷰에서도 코드를 다 볼 필요는 없다고 한다. 까다로운 부분은 보며, 설계를 이해하고 agent와 논의하는 것이 조건이다 ([20:09](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1209s)).
 
 ## 열린 쟁점: 사전 설계를 어디까지 하는가
 
@@ -66,6 +69,7 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 
 ## Related
 
+- [[peter-steinberger]] — 자신의 방식을 이 이름으로 부르는 사람
 - [[software-engineering]] — 코드 작성보다 넓은 일과 시스템 역량
 - [[ai-agent]] — 병렬로 다루는 대상의 정의와 권한 문제
 - [[closing-the-loop]] — 이 방식의 핵심 원칙
@@ -80,3 +84,4 @@ OpenClaw는 대부분의 운영 앱보다 "YOLO project"에 가까우니 걸러 
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-02-y-combinator-cursor-for-product-managers|Cursor for Product Managers (2026-02-02)]]
 - [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]
+- [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]

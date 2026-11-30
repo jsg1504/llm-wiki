@@ -3,7 +3,7 @@ title: AI Agent
 type: concept
 created: 2026-11-30
 updated: 2026-11-30
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -57,6 +57,7 @@ Peter Steinberger는 MCP보다 CLI를 선호한다 ([[2026-01-28-pragmatic-engin
 - **MCP의 문제로 드는 것:** session을 시작할 때 모든 함수와 설명을 미리 로드한다 ([1:22:19](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4939s)). 결과를 거를 수 없어 불필요한 내용이 context에 쌓이고 ([1:22:49](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4969s)), 호출을 script로 연결할 수 없다 ([1:23:21](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5001s)).
 - **CLI의 장점으로 드는 것:** 모델이 bash를 잘 쓰고 ([1:22:19](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4939s)) 필요한 부분만 거를 수 있다 ([1:22:49](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4969s)).
 - **인정하는 점:** MCP 덕분에 기업들이 API를 더 열었다 ([1:21:45](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4905s)).
+- **02-07에 더한 논거:** CLI로 변환하면 재시작 없이 필요할 때 MCP를 쓸 수 있고 ([[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]], [20:39](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1239s)) 더 잘 확장된다고 한다 ([21:09](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1269s)). 사람이 쓰는 도구를 그대로 주는 것이라는 진행자의 정리에 동의한다 ([21:30](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1290s)). 같은 사람의 말이므로 독립된 근거가 늘어난 것은 아니다.
 - **진행자의 반론:** 필요한 도구를 찾아 로드하는 방식 등으로 시간이 지나면 풀릴 문제일 수 있다 ([1:23:21](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5001s), [1:23:52](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=5032s)).
 - **MCP를 권하는 쪽:** [[2026-01-31-ibm-technology-what-is-vibe-coding|IBM vibe coding 영상]]은 구현 중에 MCP를 쓰는 것이 유용하다고 한다 ([4:32](https://www.youtube.com/watch?v=Y68FF_nUSWE&t=272s)). CLI와 비교하지는 않는다.
 
@@ -65,6 +66,8 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 ## 자율성과 권한
 
 [[openclaw]]는 만들지 않은 기능을 스스로 해결하는 과정에서 컴퓨터에 있던 API key를 찾아 썼다 ([1:19:04](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4744s)). 자율성이 커질 때 권한을 어떻게 제한할지 묻게 하는 사례다.
+
+제작자는 이 일을 다시 말하며, 코딩 능력이 현실의 문제에도 적용되는 창의적 문제 해결 능력이라고 본다 ([[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]], [9:14](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=554s), [9:44](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=584s)). 공개 채널에서 주인의 말만 듣게 한 방식과 그 한계는 [[openclaw]] 참조.
 
 ## 여러 agent를 다룰 때
 
@@ -80,6 +83,7 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 
 ## Related
 
+- [[peter-steinberger]] — CLI를 선호하는 쪽
 - [[software-engineering]] — 자동화의 범위와 시스템 역량
 - [[openclaw]] — 자율성의 힘과 권한 위험을 보여주는 사례
 - [[agentic-engineering]] — 여러 agent를 병렬로 쓰는 개발 방식
@@ -94,3 +98,4 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 - [[wiki/sources/2026-01-28-pragmatic-engineer-openclaw-creator-ship-code|The creator of OpenClaw (2026-01-28)]]
 - [[wiki/sources/2026-01-31-ibm-technology-what-is-vibe-coding|What Is Vibe Coding? (2026-01-31)]]
 - [[wiki/sources/2026-02-04-pragmatic-engineer-third-golden-age-grady-booch|The third golden age of software engineering (2026-02-04)]]
+- [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
