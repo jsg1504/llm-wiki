@@ -2,7 +2,7 @@
 title: "Inside Claude Code With Its Creator Boris Cherny"
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 source_file: ../../raw/videos/2026-02-17-y-combinator-inside-claude-code-boris-cherny.md
 source_url: https://www.youtube.com/watch?v=PQU9o_5rHC4
 author: Y Combinator
@@ -42,6 +42,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-21-y-combinator-agent-economy]] — agent의 관점에서 만들라는 권고
 - [[claude-code]] — 제품의 유래와 원칙
 - [[context-engineering]] — 최소한의 지침, scaffolding
 - [[agentic-engineering]] — plan mode와 spec

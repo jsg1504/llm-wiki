@@ -109,3 +109,10 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[agent-security]], [[agent-evaluation]], [[ai-agent]], [[openclaw]], [[2026-01-13-google-cloud-tech-gemini-cli-adk-agent]]·[[2026-01-28-pragmatic-engineer-openclaw-creator-ship-code]]·[[2026-02-10-ibm-technology-securing-agents-zero-trust]] (Connections), [[index]], [[glossary]] (DevSecOps, drift, RBAC, sandbox), 2026_ai_agent_videos_monthly.md (10/232)
 - contradictions: 없음. 평가의 강조점 차이는 [[agent-evaluation]]에 기록.
 - notes: 02-10과 발표자·조직이 같아 독립된 확인으로 세지 않음. IBM과 Anthropic의 guide를 소개하는 영상이라 Claude의 이해관계도 명시. sandbox·NHI·IAM·MCP 독립 페이지는 보류.
+
+## [2026-12-01 00:00] ingest | The AI Agent Economy Is Here
+- source: [[2026-02-21-y-combinator-agent-economy]]
+- created: 없음 (source 페이지만)
+- updated: [[ai-agent]], [[agent-security]], [[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]]·[[2026-02-17-y-combinator-inside-claude-code-boris-cherny]]·[[2026-02-10-ibm-technology-securing-agents-zero-trust]] (Connections), [[index]], [[glossary]] (MoltBook, swarm intelligence), 2026_ai_agent_videos_monthly.md (11/232)
+- contradictions: 없음. 사람의 도구와 agent용 도구는 [[ai-agent]]에 강조점의 차이로 기록.
+- notes: 자동 자막. YC 회사의 사례가 중심이라 이해관계를 명시. swarm과 AGI 전망은 source 페이지에만 기록. "Netlify"·"LLM.text"는 원문대로 두고 확인 필요로 표시. agent economy·agent experience·MoltBook·swarm intelligence 독립 페이지는 보류.

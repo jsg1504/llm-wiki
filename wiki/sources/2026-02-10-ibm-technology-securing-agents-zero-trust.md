@@ -2,7 +2,7 @@
 title: "Securing AI Agents with Zero Trust"
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 source_file: ../../raw/videos/2026-02-10-ibm-technology-securing-agents-zero-trust.md
 source_url: https://www.youtube.com/watch?v=d8d9EZHU7fw
 author: IBM Technology
@@ -38,6 +38,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-21-y-combinator-agent-economy]] — agent 전용 계정의 사례
 - [[2026-02-19-ibm-technology-architect-secure-agents]] — 같은 발표자의 후속 영상
 - [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — 실행 환경의 보호 장치 사례
 - [[agent-security]] — 원칙, 위협, 방어 수단

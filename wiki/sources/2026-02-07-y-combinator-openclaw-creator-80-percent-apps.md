@@ -2,7 +2,7 @@
 title: "OpenClaw Creator: Why 80% Of Apps Will Disappear"
 type: source
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-01
 source_file: ../../raw/videos/2026-02-07-y-combinator-openclaw-creator-80-percent-apps.md
 source_url: https://www.youtube.com/watch?v=4uzGDAoNOZc
 author: Y Combinator
@@ -49,6 +49,7 @@ status: mature
 
 ## Connections
 
+- [[2026-02-21-y-combinator-agent-economy]] — agent 전용 도구를 좋은 예로 드는 대담
 - [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — 주인 구분과 다른 최소 권한
 - [[agent-security]] — 주인의 말만 듣게 하기
 - [[peter-steinberger]] — 두 인터뷰에서 반복하는 입장

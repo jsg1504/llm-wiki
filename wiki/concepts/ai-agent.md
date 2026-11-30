@@ -2,8 +2,8 @@
 title: AI Agent
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
-sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents]
+updated: 2026-12-01
+sources: [2026-01-26-ibm-technology-agents-vs-llms, 2026-01-13-google-cloud-tech-gemini-cli-adk-agent, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-04-pragmatic-engineer-third-golden-age-grady-booch, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents, 2026-02-21-y-combinator-agent-economy]
 tags: [ai-agent, llm, tool-use]
 status: draft
 ---
@@ -65,6 +65,17 @@ Peter Steinberger는 MCP보다 CLI를 선호한다 ([[2026-01-28-pragmatic-engin
 
 MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 모순은 아니다. 비교하는 소스가 더 쌓이면 다시 판단한다.
 
+## agent가 도구를 고를 때
+
+[[2026-02-21-y-combinator-agent-economy|YC agent 경제 대담]]은 agent가 도구를 고르는 사용자가 된다고 본다 ([2:44](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=164s)). 사례 대부분이 YC 회사의 이야기이며 측정된 비교는 없다.
+
+- **문서:** 문서를 agent가 도구를 추천하게 하는 입구로 본다 ([9:37](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=577s)). email 도구 Resend는 질문 형태의 구조 ([7:49](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=469s))와 코드 예제 ([8:52](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=532s))로 문서를 agent에 맞췄다고 한다.
+- **API:** agent는 website보다 API를 원한다고 본다 ([22:53](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=1373s)).
+- **나쁜 선택:** Claude Code가 여러 해 된 Whisper V1을 골라 1시간 영상의 처리에 1시간이 걸렸고 ([5:57](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=357s)), 진행자는 다른 도구의 답에서 더 빠르고 싸다는 Groq를 찾았다 ([6:28](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=388s)). 문서와 예제의 차이를 원인의 일부로 본다 ([6:59](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=419s)).
+- **사람의 도구인가, agent용 도구인가:** Peter Steinberger는 사람이 쓰는 도구를 준다는 정리에 동의하고 ([[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]], [21:30](https://www.youtube.com/watch?v=4uzGDAoNOZc&t=1290s)), 이 대담은 agent 전용 email을 좋은 예로 든다 ([11:42](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=702s)). 앞은 CLI, 뒤는 계정 서비스라 **강조점이 다르다.**
+
+> 💭 Claude의 해석: agent의 선택은 품질 신호가 아닐 수 있다. 훈련 자료와 문서에 많이 나온 도구가 유리하다면 선택은 좋음보다 **노출**을 반영한다.
+
 ## 자율성과 권한
 
 [[openclaw]]는 만들지 않은 기능을 스스로 해결하는 과정에서 컴퓨터에 있던 API key를 찾아 썼다 ([1:19:04](https://www.youtube.com/watch?v=8lF7HmQ_RgY&t=4744s)). 자율성이 커질 때 권한을 어떻게 제한할지 묻게 하는 사례다.
@@ -110,3 +121,4 @@ MCP를 쓰는 두 영상(Google Cloud, IBM)은 CLI와 비교하지 않으므로 
 - [[wiki/sources/2026-02-10-ibm-technology-securing-agents-zero-trust|Securing AI Agents with Zero Trust (2026-02-10)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
 - [[wiki/sources/2026-02-19-ibm-technology-architect-secure-agents|Guide to Architect Secure AI Agents (2026-02-19)]]
+- [[wiki/sources/2026-02-21-y-combinator-agent-economy|The AI Agent Economy Is Here (2026-02-21)]]

@@ -2,7 +2,7 @@
 title: Wiki Index
 type: meta
 created: 2026-04-28
-updated: 2026-11-30
+updated: 2026-12-01
 status: mature
 ---
 
@@ -23,9 +23,9 @@ status: mature
 ## 💡 Concepts (개념·패턴·알고리즘)
 
 - [[agent-evaluation]] — agent의 응답과 도구 사용을 채점하고 CI 관문으로 쓰는 일 (소스 5개, 마지막 업데이트 2026-11-30)
-- [[agent-security]] — agent의 신원·권한·도구·행동을 통제하는 원칙과 방어 (소스 6개, 마지막 업데이트 2026-11-30)
+- [[agent-security]] — agent의 신원·권한·도구·행동을 통제하는 원칙과 방어 (소스 7개, 마지막 업데이트 2026-12-01)
 - [[agentic-engineering]] — 사람이 구조를 설계하고 agent가 구현·검증하는 개발 방식 (소스 7개, 마지막 업데이트 2026-11-30)
-- [[ai-agent]] — LLM에 계획·도구·자율성을 더한 시스템의 정의와 LLM/agent 선택 기준 (소스 9개, 마지막 업데이트 2026-11-30)
+- [[ai-agent]] — LLM에 계획·도구·자율성을 더한 시스템의 정의와 LLM/agent 선택 기준 (소스 10개, 마지막 업데이트 2026-12-01)
 - [[closing-the-loop]] — agent가 자기 작업을 검증하고 스스로 고치게 하는 일 (소스 4개, 마지막 업데이트 2026-11-30)
 - [[context-engineering]] — LLM에 여러 수준의 지침을 주어 출력을 최적화하는 일 (소스 3개, 마지막 업데이트 2026-11-30)
 - [[software-engineering]] — 여러 힘의 균형을 잡는 일, 추상화의 역사와 자동화 범위 논쟁 (소스 4개, 마지막 업데이트 2026-11-30)
@@ -49,10 +49,11 @@ status: mature
 - [[2026-01-31-ibm-technology-what-is-vibe-coding]] — vibe coding의 정의와 단계별 모범 사례 (IBM Technology, 2026-01-31, 마지막 업데이트 2026-11-30)
 - [[2026-02-02-y-combinator-cursor-for-product-managers]] — 무엇을 만들지 정하는 일을 돕는 AI-native 시스템 제안 (Y Combinator, 2026-02-02, 마지막 업데이트 2026-11-30)
 - [[2026-02-04-pragmatic-engineer-third-golden-age-grady-booch]] — 추상화의 역사로 본 AI와 software engineering, Grady Booch 인터뷰 (The Pragmatic Engineer, 2026-02-04, 마지막 업데이트 2026-11-30)
-- [[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]] — local 실행, 앱의 미래, 기억의 소유를 말하는 OpenClaw 제작자 인터뷰 (Y Combinator, 2026-02-07, 마지막 업데이트 2026-11-30)
-- [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — zero trust로 본 agent의 위협과 방어 (IBM Technology, 2026-02-10, 마지막 업데이트 2026-11-30)
-- [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — Claude Code의 유래와 제작 원칙, 코딩의 전망, Boris Cherny 인터뷰 (Y Combinator, 2026-02-17, 마지막 업데이트 2026-11-30)
+- [[2026-02-07-y-combinator-openclaw-creator-80-percent-apps]] — local 실행, 앱의 미래, 기억의 소유를 말하는 OpenClaw 제작자 인터뷰 (Y Combinator, 2026-02-07, 마지막 업데이트 2026-12-01)
+- [[2026-02-10-ibm-technology-securing-agents-zero-trust]] — zero trust로 본 agent의 위협과 방어 (IBM Technology, 2026-02-10, 마지막 업데이트 2026-12-01)
+- [[2026-02-17-y-combinator-inside-claude-code-boris-cherny]] — Claude Code의 유래와 제작 원칙, 코딩의 전망, Boris Cherny 인터뷰 (Y Combinator, 2026-02-17, 마지막 업데이트 2026-12-01)
 - [[2026-02-19-ibm-technology-architect-secure-agents]] — agent의 위협과 sandbox, 개발 주기 전체의 보안 (IBM Technology, 2026-02-19, 마지막 업데이트 2026-11-30)
+- [[2026-02-21-y-combinator-agent-economy]] — agent가 도구를 고르고 계정을 쓰는 경제에 대한 YC 대담 (Y Combinator, 2026-02-21, 마지막 업데이트 2026-12-01)
 
 ---
 

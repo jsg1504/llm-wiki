@@ -2,8 +2,8 @@
 title: Agent Security
 type: concept
 created: 2026-11-30
-updated: 2026-11-30
-sources: [2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents]
+updated: 2026-12-01
+sources: [2026-02-10-ibm-technology-securing-agents-zero-trust, 2026-01-28-pragmatic-engineer-openclaw-creator-ship-code, 2026-01-31-ibm-technology-what-is-vibe-coding, 2026-02-07-y-combinator-openclaw-creator-80-percent-apps, 2026-02-17-y-combinator-inside-claude-code-boris-cherny, 2026-02-19-ibm-technology-architect-secure-agents, 2026-02-21-y-combinator-agent-economy]
 tags: [agent-security, zero-trust, credentials, prompt-injection]
 status: draft
 ---
@@ -79,6 +79,12 @@ IBM zero trust 영상이 드는 공격 지점과 방어 수단이다. 짝은 이
 - **권한 상승보다 과도한 접근에 가깝다.** agent는 새 권한을 얻었다기보다 이미 닿을 수 있던 자격 증명을 썼다. sandbox와 최소 권한이 먼저 막을 지점이다.
 - **두 질문을 나눠야 한다.** 주인 구분은 **누구의 말을 듣는가**, 최소 권한은 **무엇을 할 수 있는가**를 다룬다. 침해를 가정하면 앞의 장치가 뚫린 뒤의 피해까지 설계해야 한다.
 
+## 전용 계정과 책임
+
+[[2026-02-21-y-combinator-agent-economy|YC agent 경제 대담]]은 OpenClaw에 개인 email을 연결하는 것을 미심쩍게 보고, agent 전용 email과 전화번호를 권한다 ([11:42](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=702s)). agent는 문서에 서명할 수 있는 법적 주체가 아니므로 책임을 질 사람이 필요하다고 말한다 ([18:43](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=1123s)). 전용 email을 만드는 Agent Mail은 YC 회사다 ([11:11](https://www.youtube.com/watch?v=Q8wVMdwhlh4&t=671s)).
+
+> 💭 Claude의 해석: 전용 계정은 **신원의 분리**이지 최소 권한은 아니다. 그 계정으로 할 수 있는 일은 따로 제한해야 한다. 또한 agent가 읽고 따르는 문서는 과장이나 숨은 지시로 조작하는 통로가 될 수 있다. 대담은 이 위험을 다루지 않는다. 아래의 간접 prompt injection 쟁점과 이어진다.
+
 ## 실행 환경의 보호 장치
 
 [[2026-02-17-y-combinator-inside-claude-code-boris-cherny|Claude Code 제작자 인터뷰]]에 따르면 Cowork는 Claude Code를 감싼 비개발자용 제품이다 ([48:28](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=2908s)). 모든 코드를 virtual machine에서 실행하고, 삭제 방지와 권한 확인 같은 guardrail을 두었다고 한다 ([49:00](https://www.youtube.com/watch?v=PQU9o_5rHC4&t=2940s)). 제작사의 설명이며 효과를 시험한 자료는 없다.
@@ -106,3 +112,4 @@ IBM zero trust 영상이 드는 공격 지점과 방어 수단이다. 짝은 이
 - [[wiki/sources/2026-02-07-y-combinator-openclaw-creator-80-percent-apps|OpenClaw Creator: Why 80% Of Apps Will Disappear (2026-02-07)]]
 - [[wiki/sources/2026-02-17-y-combinator-inside-claude-code-boris-cherny|Inside Claude Code With Its Creator Boris Cherny (2026-02-17)]]
 - [[wiki/sources/2026-02-19-ibm-technology-architect-secure-agents|Guide to Architect Secure AI Agents (2026-02-19)]]
+- [[wiki/sources/2026-02-21-y-combinator-agent-economy|The AI Agent Economy Is Here (2026-02-21)]]
