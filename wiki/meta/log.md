@@ -318,3 +318,7 @@ grep "^## \[.*\] ingest" wiki/meta/log.md
 - updated: [[ai-native-sdlc]], [[loop-engineering]], [[meta-harness]], [[agent-evaluation]], [[anthropic]], [[index]]
 - contradictions: 없음. [[ai-native-sdlc]] Stage 5에 "공식 코드 리뷰를 없애고 Claude와 페어링한 회사" ℹ️ 노트(독자·맥락이 다르고, 비동기 게이트 → 동기 페어링으로 읽음). [[loop-engineering]] taste 모순에 Osmani 쪽 현장 증언 추가, 판정 유지(미해결)
 - notes: URL(assets.claude.com PDF)로 받은 기술 보고서. 이 위키의 첫 조직·노동경제 소스이자 첫 Institute 소스. 사용자 합의로 안 A(새 topic) 채택, 고용 영향은 source 페이지에 두고 topic에는 짧게. raw 복사는 권한에서 막혀 사용자가 `raw/papers/2026-11-23-working-with-ai.pdf`로 직접 넣기로 함. 퍼센트는 측정값이 아니라 응답 분포로 표기. ai-native-sdlc Open Question 두 개(정량 데이터, PO의 읽는 눈)에 부분 답을 달았다. 역링크(§4.4): 합의된 ai-native-sdlc·loop-engineering·meta-harness·agent-evaluation·anthropic은 본문 문장으로. source 페이지 4개는 규칙상 생략. 범위 밖 후보 topic 3개(context-and-memory, agent-fundamentals, multi-agent-systems)와 concept 다수(agentic-governance, artifact-chain, subagent 등)는 사용자 확인 대기.
+
+## [2026-11-30 23:16] manual | 커밋 범위 규칙을 git hook으로 강제
+- touched: [[log]], CLAUDE.md (§9·§10), README.md, .githooks/{pre-commit,pre-merge-commit,pre-push}, scripts/check-commit-scope.sh, scripts/bootstrap.sh
+- notes: pure 532a149을 cherry-pick. 기능·콘텐츠 혼합 커밋, pure의 콘텐츠, agentic으로의 pure merge를 거부. log.md 기록은 기능 커밋 다음의 별도 커밋으로 변경.
